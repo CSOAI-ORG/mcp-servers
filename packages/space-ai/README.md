@@ -1,6 +1,6 @@
 # Space Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in space systems. Covers autonomous spacecraft, satellite constellations, space debris management, launch safety, and dual-use technology.
 

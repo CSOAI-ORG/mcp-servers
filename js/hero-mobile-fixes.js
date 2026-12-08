@@ -189,7 +189,7 @@ class MEOKAIHeroMobileFixes {
           🛡️ MEOK AI
         </div>
         <div style="color: #4299e1; font-size: 0.875rem; font-weight: 500;">
-          Cyber Security Global Alliance
+          MEOK AI Labs
         </div>
       `;
       
@@ -306,8 +306,8 @@ class MEOKAIHeroMobileFixes {
   // 📱 Enhance Mobile Navigation
   enhanceMobileNavigation() {
     this.setupMobileMenu();
-    this.addMobileMenuToggle();
-    this.improveMobileMenuStyling();
+    if (typeof this.addMobileMenuToggle === 'function') this.addMobileMenuToggle();
+    if (typeof this.improveMobileMenuStyling === 'function') this.improveMobileMenuStyling();
   }
 
   setupMobileMenu() {
@@ -360,7 +360,7 @@ class MEOKAIHeroMobileFixes {
         🛡️ MEOK AI
       </div>
       <div style="color: #4299e1; font-size: 0.875rem; font-weight: 500;">
-        Cyber Security Global Alliance
+        MEOK AI Labs
       </div>
     `;
 
@@ -656,7 +656,7 @@ class MEOKAIHeroMobileFixes {
       
       brand.innerHTML = `
         <span style="font-size: 1.25rem;">🛡️ MEOK AI</span>
-        <span style="font-size: 0.875rem; color: #4a5568;">Cyber Security Global Alliance</span>
+        <span style="font-size: 0.875rem; color: #4a5568;">MEOK AI Labs</span>
       `;
       
       nav.insertBefore(brand, nav.firstChild);

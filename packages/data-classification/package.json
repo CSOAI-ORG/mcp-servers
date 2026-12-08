@@ -2,7 +2,7 @@
   "name": "@meok-global/data-classification",
   "version": "1.0.0",
   "description": "CSOAI Data Classification — Automated data discovery, sensitivity labelling, and DLP policy enforcement",
-  "author": "MEOK AI Labs — Cyber Security Global Alliance",
+  "author": "MEOK AI Labs — MEOK AI Labs",
   "license": "CC0-1.0",
   "repository": {
     "type": "git",

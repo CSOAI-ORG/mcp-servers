@@ -375,7 +375,7 @@ class MEOKAICorrectBranding {
         <div class="meok-hero-content">
           <div class="meok-hero-logo">
             <div class="meok-logo-container">
-              <h1>Cyber Security Global Alliance</h1>
+              <h1>MEOK AI Labs</h1>
             </div>
           </div>
           
@@ -679,7 +679,7 @@ class MEOKAICorrectBranding {
         <div class="meok-logo-container">
           <span class="meok-brand-text">MEOK AI</span>
           <span style="color: var(--meok-text-secondary); font-size: 0.875rem; font-weight: 500;">
-            Cyber Security Global Alliance
+            MEOK AI Labs
           </span>
         </div>
       `;
@@ -692,7 +692,7 @@ class MEOKAICorrectBranding {
         <div class="meok-logo-container" style="margin-right: auto;">
           <span class="meok-brand-text">MEOK AI</span>
           <span style="color: var(--meok-text-secondary); font-size: 0.875rem; font-weight: 500;">
-            Cyber Security Global Alliance
+            MEOK AI Labs
           </span>
         </div>
       `;

@@ -55,7 +55,7 @@ function createDashboardSideNav() {
         <img src="/assets/meok-logo-white.svg" alt="MEOK AI" style="width: 32px; height: 32px;" onerror="this.style.display='none'">
         <div>
           <div style="font-weight: 700; font-size: 1.1rem;">MEOK AI Dashboard</div>
-          <div style="font-size: 0.8rem; opacity: 0.7;">Cyber Security Global Alliance</div>
+          <div style="font-size: 0.8rem; opacity: 0.7;">MEOK AI Labs</div>
         </div>
       </div>
       <div class="user-info" style="

@@ -2,7 +2,7 @@
   "name": "@meok-global/incident-response",
   "version": "1.0.0",
   "description": "CSOAI Incident Response — SOAR workflows, playbook execution, alert triage, and forensic analysis",
-  "author": "MEOK AI Labs — Cyber Security Global Alliance",
+  "author": "MEOK AI Labs — MEOK AI Labs",
   "license": "CC0-1.0",
   "repository": {
     "type": "git",

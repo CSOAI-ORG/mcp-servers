@@ -1,6 +1,6 @@
 # Retail Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in retail and e-commerce. Covers dynamic pricing, recommendation engines, customer profiling, inventory AI, and consumer protection.
 

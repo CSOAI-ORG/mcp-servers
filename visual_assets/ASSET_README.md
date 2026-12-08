@@ -3,7 +3,7 @@
 ## Complete Asset Package Summary
 
 ### BRAND SPECIFICATIONS
-- Company: MEOK AI Labs - Cyber Security Global Alliance
+- Company: MEOK AI Labs - MEOK AI Labs
 - Style: Futuristic, bold, professional, enterprise-grade
 - Theme: Dark with electric blue, cyan, purple, gold accents
 - Total Assets: 21 high-quality images

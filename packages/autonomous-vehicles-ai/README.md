@@ -1,6 +1,6 @@
 # Autonomous Vehicles Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess regulatory compliance for autonomous vehicle AI systems. Covers EU AI Act high-risk classification, UNECE WP.29, NHTSA, ISO 26262, safety validation, and liability frameworks.
 

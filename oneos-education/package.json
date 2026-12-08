@@ -12,7 +12,7 @@
   "bin": {
     "oneos-education-mcp": "dist/index.js"
   },
-  "author": "MEOK AI Labs — Cyber Security Global Alliance",
+  "author": "MEOK AI Labs — MEOK AI Labs",
   "license": "CC0-1.0",
   "repository": {
     "type": "git",

@@ -87,13 +87,7 @@ const MEOK_AI_PARTNERS = {
   
   // Leadership & Governance
   leadership: {
-    jamesCastle: {
-      name: 'Nicholas Templeman',
-      role: 'Global Chairperson MEOK AI & CEO MEOK AI',
-      description: 'Global chairperson of MEOK AI and CEO of MEOK AI Defense Solutions, leading strategic governance and defense AI initiatives.',
-      expertise: ['Defense AI', 'Strategic Governance', 'Global Leadership'],
-      background: 'CMMC co-creator, defense contractor, strategic governance expert'
-    },
+    
     
     nicholasTempleman: {
       name: 'Nicholas Templeman',

@@ -1,6 +1,6 @@
 # Cobol Bridge MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 COBOL-to-AI Bridge MCP Server — Legacy enterprise integration for CICS/IMS mainframes, COBOL copybook parsing, JCL scanning, and VSAM mapping to AI governance APIs
 

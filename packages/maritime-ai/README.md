@@ -1,6 +1,6 @@
 # Maritime Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in maritime operations. Covers autonomous vessels, port operations, maritime safety, emissions monitoring, and piracy/security.
 

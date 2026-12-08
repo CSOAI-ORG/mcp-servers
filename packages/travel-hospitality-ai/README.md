@@ -1,6 +1,6 @@
 # Travel Hospitality Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in travel and hospitality. Covers dynamic pricing, guest profiling, automated border control, loyalty manipulation, and accessibility.
 

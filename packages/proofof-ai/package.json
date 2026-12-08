@@ -2,7 +2,7 @@
   "name": "@meok-global/proofof-ai",
   "version": "1.0.0",
   "description": "Blockchain-verified AI content authentication and deepfake detection MCP server",
-  "author": "MEOK AI Labs — Cyber Security Global Alliance",
+  "author": "MEOK AI Labs — MEOK AI Labs",
   "license": "CC0-1.0",
   "homepage": "https://proofof.ai",
   "main": "dist/index.js",
