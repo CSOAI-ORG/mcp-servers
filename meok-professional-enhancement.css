@@ -4,7 +4,7 @@
 /* Professional FAQ Section Styling */
 .faq-professional-section {
     padding: 80px 0;
-    background: linear-gradient(135deg, var(--csga-darker) 0%, var(--csga-dark) 100%);
+    background: linear-gradient(135deg, var(--meok-darker) 0%, var(--meok-dark) 100%);
     position: relative;
 }
 
@@ -30,9 +30,9 @@
     font-family: var(--font-primary);
     font-size: clamp(2.5rem, 5vw, 3.5rem);
     font-weight: 800;
-    color: var(--csga-light);
+    color: var(--meok-light);
     margin-bottom: 20px;
-    background: linear-gradient(135deg, var(--csga-light), var(--csga-primary));
+    background: linear-gradient(135deg, var(--meok-light), var(--meok-primary));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -40,7 +40,7 @@
 
 .faq-subtitle-professional {
     font-size: var(--text-xl);
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     margin-bottom: 0;
 }
 
@@ -82,7 +82,7 @@
     font-family: var(--font-primary);
     font-size: var(--text-lg);
     font-weight: 600;
-    color: var(--csga-light);
+    color: var(--meok-light);
     margin: 0;
     line-height: 1.4;
 }
@@ -90,7 +90,7 @@
 .faq-icon-professional {
     font-size: 24px;
     font-weight: 300;
-    color: var(--csga-primary);
+    color: var(--meok-primary);
     transition: transform 0.3s ease;
     flex-shrink: 0;
     margin-left: 20px;
@@ -111,7 +111,7 @@
 }
 
 .faq-answer-professional p {
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     line-height: 1.7;
     margin: 0;
 }
@@ -131,12 +131,12 @@
     font-family: var(--font-primary);
     font-size: var(--text-2xl);
     font-weight: 700;
-    color: var(--csga-light);
+    color: var(--meok-light);
     margin-bottom: 10px;
 }
 
 .faq-cta-professional p {
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     font-size: var(--text-lg);
     margin-bottom: 30px;
 }
@@ -145,7 +145,7 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     color: white;
     padding: 16px 32px;
     border-radius: 12px;
@@ -160,7 +160,7 @@
 }
 
 .btn-professional-primary:hover {
-    background: linear-gradient(135deg, var(--csga-secondary), var(--csga-primary));
+    background: linear-gradient(135deg, var(--meok-secondary), var(--meok-primary));
     transform: translateY(-3px);
     box-shadow: 0 15px 35px rgba(59, 130, 246, 0.3);
 }
@@ -173,7 +173,7 @@
 
 .professional-hero-enhanced {
     padding: 120px 0 80px 0;
-    background: linear-gradient(135deg, var(--csga-darker) 0%, var(--csga-dark) 50%, var(--csga-darker) 100%);
+    background: linear-gradient(135deg, var(--meok-darker) 0%, var(--meok-dark) 50%, var(--meok-darker) 100%);
     position: relative;
     overflow: hidden;
 }
@@ -204,7 +204,7 @@
     font-weight: 800;
     line-height: 1.1;
     margin-bottom: 30px;
-    background: linear-gradient(135deg, var(--csga-light), var(--csga-primary), var(--csga-accent));
+    background: linear-gradient(135deg, var(--meok-light), var(--meok-primary), var(--meok-accent));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -212,7 +212,7 @@
 
 .professional-hero-subtitle {
     font-size: clamp(1.1rem, 3vw, 1.5rem);
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     line-height: 1.6;
     margin-bottom: 40px;
     max-width: 600px;
@@ -254,7 +254,7 @@
     left: 0;
     right: 0;
     height: 4px;
-    background: linear-gradient(90deg, var(--csga-primary), var(--csga-accent));
+    background: linear-gradient(90deg, var(--meok-primary), var(--meok-accent));
     transform: scaleX(0);
     transition: transform 0.3s ease;
 }
@@ -273,7 +273,7 @@
 .professional-card-icon {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     border-radius: 16px;
     display: flex;
     align-items: center;
@@ -289,13 +289,13 @@
     font-family: var(--font-primary);
     font-size: var(--text-xl);
     font-weight: 700;
-    color: var(--csga-light);
+    color: var(--meok-light);
     margin-bottom: 16px;
     line-height: 1.3;
 }
 
 .professional-card-description {
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     line-height: 1.6;
     margin-bottom: 24px;
 }
@@ -304,14 +304,14 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: var(--csga-primary);
+    color: var(--meok-primary);
     text-decoration: none;
     font-weight: 600;
     transition: all 0.3s ease;
 }
 
 .professional-card-cta:hover {
-    color: var(--csga-accent);
+    color: var(--meok-accent);
     transform: translateX(5px);
 }
 
@@ -338,14 +338,14 @@
     font-family: var(--font-primary);
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 800;
-    color: var(--csga-primary);
+    color: var(--meok-primary);
     display: block;
     line-height: 1;
     margin-bottom: 10px;
 }
 
 .trust-label-professional {
-    color: var(--csga-gray-400);
+    color: var(--meok-gray-400);
     font-size: var(--text-sm);
     text-transform: uppercase;
     letter-spacing: 1px;

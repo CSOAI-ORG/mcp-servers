@@ -31,7 +31,7 @@
     display: flex;
     align-items: center;
     gap: var(--space-3);
-    color: var(--csga-light);
+    color: var(--meok-light);
     text-decoration: none;
     font-family: var(--font-primary);
     font-weight: 800;
@@ -41,7 +41,7 @@
 .nav-logo-icon {
     width: 40px;
     height: 40px;
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     border-radius: var(--radius-lg);
     display: flex;
     align-items: center;
@@ -59,7 +59,7 @@
 }
 
 .nav-link {
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     font-weight: 500;
     position: relative;
     padding: var(--space-2) 0;
@@ -67,7 +67,7 @@
 }
 
 .nav-link:hover {
-    color: var(--csga-light);
+    color: var(--meok-light);
 }
 
 .nav-link::after {
@@ -77,7 +77,7 @@
     left: 0;
     width: 0;
     height: 2px;
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-accent));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-accent));
     transition: width var(--transition-default);
 }
 
@@ -86,7 +86,7 @@
 }
 
 .nav-cta {
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     color: white;
     padding: var(--space-3) var(--space-6);
     border-radius: var(--radius-lg);
@@ -105,7 +105,7 @@
     display: flex;
     align-items: center;
     position: relative;
-    background: linear-gradient(135deg, var(--csga-darker) 0%, var(--csga-dark) 100%);
+    background: linear-gradient(135deg, var(--meok-darker) 0%, var(--meok-dark) 100%);
     overflow: hidden;
 }
 
@@ -150,7 +150,7 @@
     gap: var(--space-2);
     background: var(--glass-bg);
     border: 1px solid var(--glass-border);
-    color: var(--csga-primary);
+    color: var(--meok-primary);
     padding: var(--space-2) var(--space-4);
     border-radius: var(--radius-full);
     font-size: var(--text-sm);
@@ -162,7 +162,7 @@
 .hero-badge-dot {
     width: 8px;
     height: 8px;
-    background: var(--csga-success);
+    background: var(--meok-success);
     border-radius: 50%;
     animation: pulse 2s infinite;
 }
@@ -173,7 +173,7 @@
     font-weight: 800;
     line-height: 1.1;
     margin-bottom: var(--space-6);
-    background: linear-gradient(135deg, var(--csga-light), var(--csga-primary));
+    background: linear-gradient(135deg, var(--meok-light), var(--meok-primary));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -181,7 +181,7 @@
 
 .hero-subtitle {
     font-size: var(--text-xl);
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     line-height: 1.6;
     margin-bottom: var(--space-8);
 }
@@ -210,14 +210,14 @@
     font-family: var(--font-primary);
     font-size: var(--text-4xl);
     font-weight: 800;
-    color: var(--csga-primary);
+    color: var(--meok-primary);
     display: block;
     line-height: 1;
 }
 
 .stat-label {
     font-size: var(--text-sm);
-    color: var(--csga-gray-400);
+    color: var(--meok-gray-400);
     margin-top: var(--space-2);
 }
 
@@ -240,7 +240,7 @@
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, var(--csga-primary), transparent);
+    background: linear-gradient(90deg, transparent, var(--meok-primary), transparent);
     transform: translateX(-100%);
     transition: transform 0.6s ease;
 }
@@ -258,7 +258,7 @@
 .feature-icon-2026 {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     border-radius: var(--radius-xl);
     display: flex;
     align-items: center;
@@ -274,12 +274,12 @@
     font-family: var(--font-primary);
     font-size: var(--text-xl);
     font-weight: 700;
-    color: var(--csga-light);
+    color: var(--meok-light);
     margin-bottom: var(--space-4);
 }
 
 .feature-description {
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     line-height: 1.6;
 }
 
@@ -302,7 +302,7 @@
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, var(--csga-primary), transparent);
+    background: linear-gradient(90deg, transparent, var(--meok-primary), transparent);
     animation: shimmer 3s linear infinite;
 }
 
@@ -323,7 +323,7 @@
 .dashboard-icon {
     width: 32px;
     height: 32px;
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     border-radius: var(--radius-lg);
     display: flex;
     align-items: center;
@@ -336,7 +336,7 @@
 .dashboard-title {
     font-family: var(--font-primary);
     font-weight: 600;
-    color: var(--csga-light);
+    color: var(--meok-light);
     flex: 1;
 }
 
@@ -344,7 +344,7 @@
     display: flex;
     align-items: center;
     gap: var(--space-2);
-    color: var(--csga-success);
+    color: var(--meok-success);
     font-size: var(--text-sm);
     font-weight: 500;
 }
@@ -352,7 +352,7 @@
 .status-dot {
     width: 8px;
     height: 8px;
-    background: var(--csga-success);
+    background: var(--meok-success);
     border-radius: 50%;
     animation: pulse 2s infinite;
 }
@@ -372,7 +372,7 @@
 
 .metric-label {
     font-size: var(--text-sm);
-    color: var(--csga-gray-400);
+    color: var(--meok-gray-400);
     margin-bottom: var(--space-1);
 }
 
@@ -380,20 +380,20 @@
     font-family: var(--font-primary);
     font-size: var(--text-2xl);
     font-weight: 700;
-    color: var(--csga-light);
+    color: var(--meok-light);
     line-height: 1;
 }
 
 .metric-change {
     font-size: var(--text-xs);
-    color: var(--csga-success);
+    color: var(--meok-success);
     font-weight: 600;
     margin-top: var(--space-1);
 }
 
 /* 2026 CTA Section Component */
 .cta-section-2026 {
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     border-radius: var(--radius-3xl);
     padding: var(--space-16);
     text-align: center;

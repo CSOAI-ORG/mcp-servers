@@ -1,4 +1,4 @@
-# @csgaglobal/json-transformer
+# @meok-labs/json-transformer
 
 JSON data transformation with schema validation, format conversion, path querying, and structural mapping.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/json-transformer
+npm install @meok-labs/json-transformer
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/json-transformer";
+import { createServer } from "@meok-labs/json-transformer";
 
 const server = createServer({
   // Configuration options

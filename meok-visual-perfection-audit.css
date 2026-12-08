@@ -11,8 +11,8 @@
 body {
     font-family: var(--font-secondary, 'Inter', system-ui, -apple-system, sans-serif);
     line-height: 1.6;
-    color: var(--csga-light, #f8fafc);
-    background: var(--csga-darker, #020617);
+    color: var(--meok-light, #f8fafc);
+    background: var(--meok-darker, #020617);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
@@ -23,7 +23,7 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.025em;
-    color: var(--csga-light, #f8fafc);
+    color: var(--meok-light, #f8fafc);
     margin-bottom: 1rem;
 }
 
@@ -87,7 +87,7 @@ select {
     border: 2px solid rgba(255, 255, 255, 0.1);
     border-radius: 8px;
     background: rgba(255, 255, 255, 0.05);
-    color: var(--csga-light, #f8fafc);
+    color: var(--meok-light, #f8fafc);
     font-family: var(--font-secondary, 'Inter', sans-serif);
     font-size: 1rem;
     line-height: 1.5;

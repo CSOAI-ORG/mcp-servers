@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/memory-graph",
+  "name": "@meok-labs/memory-graph",
   "version": "1.0.0",
   "description": "Knowledge graph memory system for persistent context, entity relationships, and intelligent information retrieval.",
   "main": "dist/index.js",

@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/data-classification",
+  name: "@meok-labs/data-classification",
   version: "1.0.0",
   description: "Automated data classification and labeling with sensitivity detection, PII scanning, and data governance tagging."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/data-classification MCP server running on stdio");
+  console.error("@meok-labs/data-classification MCP server running on stdio");
 }
 
 main().catch((error) => {

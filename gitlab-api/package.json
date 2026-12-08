@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/gitlab-api",
+  "name": "@meok-labs/gitlab-api",
   "version": "1.0.0",
   "description": "GitLab API integration for project management, CI/CD pipelines, merge requests, and DevOps workflow automation.",
   "main": "dist/index.js",

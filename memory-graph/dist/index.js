@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/memory-graph",
+  name: "@meok-labs/memory-graph",
   version: "1.0.0",
   description: "Knowledge graph memory system for persistent context, entity relationships, and intelligent information retrieval."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/memory-graph MCP server running on stdio");
+  console.error("@meok-labs/memory-graph MCP server running on stdio");
 }
 
 main().catch((error) => {

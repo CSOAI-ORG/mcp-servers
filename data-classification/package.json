@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/data-classification",
+  "name": "@meok-labs/data-classification",
   "version": "1.0.0",
   "description": "Automated data classification and labeling with sensitivity detection, PII scanning, and data governance tagging.",
   "main": "dist/index.js",

@@ -1,4 +1,4 @@
-# @csgaglobal/context7-docs
+# @meok-labs/context7-docs
 
 Context-aware documentation search and retrieval with semantic understanding and cross-reference capabilities.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/context7-docs
+npm install @meok-labs/context7-docs
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/context7-docs";
+import { createServer } from "@meok-labs/context7-docs";
 
 const server = createServer({
   // Configuration options

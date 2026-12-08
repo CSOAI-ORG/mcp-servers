@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/aws-cloud",
+  "name": "@meok-labs/aws-cloud",
   "version": "1.0.0",
   "description": "AWS cloud infrastructure management with resource provisioning, monitoring, cost optimization, and security compliance.",
   "main": "dist/index.js",

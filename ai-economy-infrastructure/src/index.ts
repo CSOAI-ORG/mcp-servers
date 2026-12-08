@@ -4,8 +4,8 @@
  * ai-economy-infrastructure-mcp
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * LEGAL NOTICE: This software is provided for informational and advisory
  * purposes only. It does not constitute legal, regulatory, or professional
@@ -103,7 +103,7 @@ const TOOLS: Tool[] = [
   {
     name: "ai_governance_assess",
     description:
-      "Unified AI governance assessment combining CSOAI governance and CASA certification frameworks. Provides risk classification, applicable crosswalks, CASA tier recommendation, compliance gaps, certification pathway, and cost/timeline estimates.",
+      "Unified AI governance assessment combining CSOAI governance and GSPC readiness assessment (measurement, not certification) frameworks. Provides risk classification, applicable crosswalks, CASA tier recommendation, compliance gaps, certification pathway, and cost/timeline estimates.",
     inputSchema: AiGovernanceAssessInputSchema,
   },
   {
@@ -127,7 +127,7 @@ const TOOLS: Tool[] = [
   {
     name: "ai_learning_pathway",
     description:
-      "Cross-ecosystem learning recommendations feeding into OneOS MOOC. Provides personalized learning pathway across BMCC Cyber, CSGA training, OneOS courses, K.A.T.A. belts, and CASA certification prep.",
+      "Cross-ecosystem learning recommendations feeding into OneOS MOOC. Provides personalized learning pathway across BMCC Cyber, MEOK training, OneOS courses, K.A.T.A. belts, and GSPC readiness assessment (measurement, not certification) prep.",
     inputSchema: AiLearningPathwayInputSchema,
   },
   {
@@ -145,7 +145,7 @@ const TOOLS: Tool[] = [
   {
     name: "ai_incident_command",
     description:
-      "Cross-ecosystem incident response coordination. Coordinates response across CSGA, CSOAI, QuantraNet, and PROOFOF. Handles cyber, AI safety, compliance, and quantum threats.",
+      "Cross-ecosystem incident response coordination. Coordinates response across MEOK, CSOAI, QuantraNet, and PROOFOF. Handles cyber, AI safety, compliance, and quantum threats.",
     inputSchema: AiIncidentCommandInputSchema,
   },
   {

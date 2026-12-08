@@ -39,7 +39,7 @@ const contentEnhancements = {
     'backup': 'back up',
     
     // Brand consistency
-    'csga': 'MEOK AI',
+    'meok': 'MEOK AI',
     'casa': 'CASA',
     'ai': 'AI',
     'faa': 'FAA',

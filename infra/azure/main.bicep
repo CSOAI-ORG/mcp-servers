@@ -1,8 +1,8 @@
-// CSGA Global MCP Servers — Azure Functions Infrastructure
-// Deploy with: az deployment group create -g csga-mcp -f main.bicep
+// MEOK AI Labs MCP Servers — Azure Functions Infrastructure
+// Deploy with: az deployment group create -g meok-mcp -f main.bicep
 
 param location string = resourceGroup().location
-param prefix string = 'csga-mcp'
+param prefix string = 'meok-mcp'
 
 var mcpServers = [
   'agriculture-ai'
@@ -14,7 +14,7 @@ var mcpServers = [
   'casa-certification'
   'cobol-bridge'
   'construction-ai'
-  'csga-standards'
+  'gspc-standards'
   'csoai-governance'
   'digital-human-library'
   'employment-ai'

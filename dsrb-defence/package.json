@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/dsrb-defence",
+  "name": "@meok-labs/dsrb-defence",
   "version": "1.0.0",
   "description": "Defence Standards Review Board compliance toolkit for military AI systems with STANAG alignment and NATO interoperability.",
   "main": "dist/index.js",

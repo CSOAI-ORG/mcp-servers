@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/github-api",
+  "name": "@meok-labs/github-api",
   "version": "1.0.0",
   "description": "GitHub API integration for repository management, issue tracking, PR workflows, and CI/CD pipeline monitoring.",
   "main": "dist/index.js",

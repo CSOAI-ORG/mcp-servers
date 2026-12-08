@@ -1,6 +1,6 @@
 /**
  * learning.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -37,7 +37,7 @@ function generateLearningPathway(input: LearningPathwayInput): LearningPathwayOu
   // K.A.T.A. belt progression based on skill gaps
   const kataBelts = generateKataProgression(input.skill_gaps_identified, input.role);
 
-  // CASA certification prep
+  // GSPC readiness assessment (measurement, not certification) prep
   const casaPrep = generateCasaPrep(input.sector, input.skill_gaps_identified);
 
   // Calculate total duration
@@ -105,9 +105,9 @@ function selectCourses(
   if (gapsLower.includes("security") || roleLower.includes("security")) {
     courses.push({
       name: "AI Cybersecurity Essentials",
-      provider: "CSGA",
+      provider: "MEOK",
       duration_hours: 20,
-      certification: "CSGA Level 1",
+      certification: "MEOK Level 1",
       priority: "high",
     });
   }

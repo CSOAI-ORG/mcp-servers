@@ -1,4 +1,4 @@
-# @csgaglobal/csv-analytics
+# @meok-labs/csv-analytics
 
 CSV data analysis with statistical computing, pattern detection, data transformation, and visualization generation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/csv-analytics
+npm install @meok-labs/csv-analytics
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/csv-analytics";
+import { createServer } from "@meok-labs/csv-analytics";
 
 const server = createServer({
   // Configuration options

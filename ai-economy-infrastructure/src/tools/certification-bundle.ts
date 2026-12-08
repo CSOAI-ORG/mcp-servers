@@ -1,6 +1,6 @@
 /**
  * certification-bundle.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -196,14 +196,14 @@ function buildCertificationList(
     });
   }
 
-  // Add CSGA cybersecurity for larger organizations
+  // Add MEOK cybersecurity for larger organizations
   if (
     orgProfile.size === "large" ||
     orgProfile.size === "enterprise"
   ) {
     certifications.push({
-      name: "CSGA Level 2: Advanced Security",
-      issuer: "CSGA",
+      name: "MEOK Level 2: Advanced Security",
+      issuer: "MEOK",
       duration_months: 3,
       cost_usd: 25000,
       prerequisites: ["CASA Tier 2"],

@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/incident-response",
+  "name": "@meok-labs/incident-response",
   "version": "1.0.0",
   "description": "Security incident response automation with triage, investigation, containment, and post-incident analysis workflows.",
   "main": "dist/index.js",

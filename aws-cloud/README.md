@@ -1,4 +1,4 @@
-# @csgaglobal/aws-cloud
+# @meok-labs/aws-cloud
 
 AWS cloud infrastructure management with resource provisioning, monitoring, cost optimization, and security compliance.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/aws-cloud
+npm install @meok-labs/aws-cloud
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/aws-cloud";
+import { createServer } from "@meok-labs/aws-cloud";
 
 const server = createServer({
   // Configuration options

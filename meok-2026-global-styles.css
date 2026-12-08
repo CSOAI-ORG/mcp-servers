@@ -3,28 +3,28 @@
 
 :root {
     /* 2026 MEOK AI Brand Evolution */
-    --csga-primary: #3182ce;
-    --csga-secondary: #1e40af;
-    --csga-accent: #06b6d4;
-    --csga-success: #10b981;
-    --csga-warning: #f59e0b;
-    --csga-danger: #ef4444;
+    --meok-primary: #3182ce;
+    --meok-secondary: #1e40af;
+    --meok-accent: #06b6d4;
+    --meok-success: #10b981;
+    --meok-warning: #f59e0b;
+    --meok-danger: #ef4444;
     
     /* 2026 Dark Mode First */
-    --csga-dark: #0f172a;
-    --csga-darker: #020617;
-    --csga-darkest: #000000;
-    --csga-light: #f8fafc;
-    --csga-gray-50: #f9fafb;
-    --csga-gray-100: #f3f4f6;
-    --csga-gray-200: #e5e7eb;
-    --csga-gray-300: #d1d5db;
-    --csga-gray-400: #9ca3af;
-    --csga-gray-500: #6b7280;
-    --csga-gray-600: #4b5563;
-    --csga-gray-700: #374151;
-    --csga-gray-800: #1f2937;
-    --csga-gray-900: #111827;
+    --meok-dark: #0f172a;
+    --meok-darker: #020617;
+    --meok-darkest: #000000;
+    --meok-light: #f8fafc;
+    --meok-gray-50: #f9fafb;
+    --meok-gray-100: #f3f4f6;
+    --meok-gray-200: #e5e7eb;
+    --meok-gray-300: #d1d5db;
+    --meok-gray-400: #9ca3af;
+    --meok-gray-500: #6b7280;
+    --meok-gray-600: #4b5563;
+    --meok-gray-700: #374151;
+    --meok-gray-800: #1f2937;
+    --meok-gray-900: #111827;
     
     /* 2026 Typography Scale */
     --font-primary: 'Space Grotesk', system-ui, -apple-system, sans-serif;
@@ -119,8 +119,8 @@ body {
     font-family: var(--font-secondary);
     font-size: var(--text-base);
     line-height: 1.6;
-    color: var(--csga-light);
-    background: var(--csga-darker);
+    color: var(--meok-light);
+    background: var(--meok-darker);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -132,7 +132,7 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.025em;
-    color: var(--csga-light);
+    color: var(--meok-light);
 }
 
 h1 { font-size: var(--text-5xl); }
@@ -144,19 +144,19 @@ h6 { font-size: var(--text-lg); }
 
 p {
     font-size: var(--text-base);
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     line-height: 1.7;
 }
 
 /* 2026 Links */
 a {
-    color: var(--csga-primary);
+    color: var(--meok-primary);
     text-decoration: none;
     transition: var(--transition-default);
 }
 
 a:hover {
-    color: var(--csga-accent);
+    color: var(--meok-accent);
 }
 
 /* 2026 Button System */
@@ -193,7 +193,7 @@ a:hover {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+    background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
     color: white;
     box-shadow: var(--shadow-md);
 }
@@ -205,24 +205,24 @@ a:hover {
 
 .btn-secondary {
     background: var(--glass-bg);
-    color: var(--csga-light);
+    color: var(--meok-light);
     border: 1px solid var(--glass-border);
     backdrop-filter: var(--glass-blur);
 }
 
 .btn-secondary:hover {
     background: rgba(255, 255, 255, 0.1);
-    border-color: var(--csga-primary);
+    border-color: var(--meok-primary);
 }
 
 .btn-ghost {
     background: transparent;
-    color: var(--csga-gray-300);
+    color: var(--meok-gray-300);
     border: 1px solid transparent;
 }
 
 .btn-ghost:hover {
-    color: var(--csga-light);
+    color: var(--meok-light);
     background: var(--glass-bg);
 }
 
@@ -309,16 +309,16 @@ a:hover {
 .text-left { text-align: left; }
 .text-right { text-align: right; }
 
-.text-primary { color: var(--csga-primary); }
-.text-secondary { color: var(--csga-secondary); }
-.text-accent { color: var(--csga-accent); }
-.text-light { color: var(--csga-light); }
-.text-muted { color: var(--csga-gray-400); }
+.text-primary { color: var(--meok-primary); }
+.text-secondary { color: var(--meok-secondary); }
+.text-accent { color: var(--meok-accent); }
+.text-light { color: var(--meok-light); }
+.text-muted { color: var(--meok-gray-400); }
 
-.bg-primary { background: var(--csga-primary); }
-.bg-secondary { background: var(--csga-secondary); }
-.bg-dark { background: var(--csga-dark); }
-.bg-darker { background: var(--csga-darker); }
+.bg-primary { background: var(--meok-primary); }
+.bg-secondary { background: var(--meok-secondary); }
+.bg-dark { background: var(--meok-dark); }
+.bg-darker { background: var(--meok-darker); }
 
 .rounded-sm { border-radius: var(--radius-sm); }
 .rounded { border-radius: var(--radius-default); }
@@ -431,7 +431,7 @@ a:hover {
 /* 2026 Dark Mode Enhancements */
 @media (prefers-color-scheme: dark) {
     body {
-        background: var(--csga-darkest);
+        background: var(--meok-darkest);
     }
 }
 
@@ -449,7 +449,7 @@ a:hover {
 /* 2026 High Contrast */
 @media (prefers-contrast: high) {
     :root {
-        --csga-primary: #4f9eff;
-        --csga-secondary: #3b82f6;
+        --meok-primary: #4f9eff;
+        --meok-secondary: #3b82f6;
     }
 }

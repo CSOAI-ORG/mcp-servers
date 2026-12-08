@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/gitlab-api",
+  name: "@meok-labs/gitlab-api",
   version: "1.0.0",
   description: "GitLab API integration for project management, CI/CD pipelines, merge requests, and DevOps workflow automation."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/gitlab-api MCP server running on stdio");
+  console.error("@meok-labs/gitlab-api MCP server running on stdio");
 }
 
 main().catch((error) => {

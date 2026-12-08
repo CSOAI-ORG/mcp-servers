@@ -31,7 +31,7 @@ export const SPECIALIST_MCP_REGISTRY: SpecialistMCPRegistry[] = [
   },
   {
     id: "casa-certification",
-    name: "CASA Certification Framework MCP",
+    name: "GSPC readiness assessment (measurement, not certification) Framework MCP",
     version: "1.0.0",
     endpoint: "http://localhost:3002",
     capabilities: [
@@ -54,8 +54,8 @@ export const SPECIALIST_MCP_REGISTRY: SpecialistMCPRegistry[] = [
       "CASA tier assessment, certification pathways, audit support, and compliance verification",
   },
   {
-    id: "csga-cybersecurity",
-    name: "CSGA Cybersecurity Alliance MCP",
+    id: "meok-cybersecurity",
+    name: "MEOK Cybersecurity Alliance MCP",
     version: "1.0.0",
     endpoint: "http://localhost:3003",
     capabilities: [
@@ -253,8 +253,8 @@ export function getRoutingPath(
   const routingMap: Record<string, string[]> = {
     governance: ["csoai-governance", "casa-certification"],
     certification: ["casa-certification", "bmcc-cyber", "kata-belts"],
-    security: ["csga-cybersecurity", "quantra-quantum"],
-    cybersecurity: ["csga-cybersecurity"],
+    security: ["meok-cybersecurity", "quantra-quantum"],
+    cybersecurity: ["meok-cybersecurity"],
     quantum: ["quantra-quantum"],
     pqc: ["quantra-quantum"],
     crypto: ["quantra-quantum"],
@@ -268,7 +268,7 @@ export function getRoutingPath(
     healthcare: ["cso-pharma"],
     defence: ["dao-defence"],
     military: ["dao-defence"],
-    incident: ["csga-cybersecurity", "csoai-governance"],
+    incident: ["meok-cybersecurity", "csoai-governance"],
     compliance: ["csoai-governance", "casa-certification", "cso-pharma"],
     assessment: ["csoai-governance", "casa-certification"],
   };
@@ -301,7 +301,7 @@ export function getRoutingPath(
 export const CROSS_ECOSYSTEM_ROUTES: Record<string, string[]> = {
   "csoai-governance": [
     "casa-certification",
-    "csga-cybersecurity",
+    "meok-cybersecurity",
     "cso-pharma",
     "dao-defence",
   ],
@@ -311,15 +311,15 @@ export const CROSS_ECOSYSTEM_ROUTES: Record<string, string[]> = {
     "oneos-mooc",
     "kata-belts",
   ],
-  "csga-cybersecurity": [
+  "meok-cybersecurity": [
     "csoai-governance",
     "quantra-quantum",
     "proofof-verification",
   ],
-  "quantra-quantum": ["csga-cybersecurity", "proofof-verification"],
+  "quantra-quantum": ["meok-cybersecurity", "proofof-verification"],
   "proofof-verification": [
     "csoai-governance",
-    "csga-cybersecurity",
+    "meok-cybersecurity",
     "oneos-mooc",
   ],
   "bmcc-cyber": ["casa-certification", "oneos-mooc", "kata-belts"],
@@ -330,6 +330,6 @@ export const CROSS_ECOSYSTEM_ROUTES: Record<string, string[]> = {
     "proofof-verification",
   ],
   "kata-belts": ["bmcc-cyber", "oneos-mooc", "casa-certification"],
-  "cso-pharma": ["csoai-governance", "csga-cybersecurity"],
-  "dao-defence": ["csoai-governance", "csga-cybersecurity", "quantra-quantum"],
+  "cso-pharma": ["csoai-governance", "meok-cybersecurity"],
+  "dao-defence": ["csoai-governance", "meok-cybersecurity", "quantra-quantum"],
 };

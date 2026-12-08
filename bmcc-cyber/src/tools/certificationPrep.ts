@@ -1,6 +1,6 @@
 /**
  * certificationPrep.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -361,7 +361,7 @@ const CERT_SPECS: { [key: string]: CertSpec } = {
     prep_weeks: 10,
   },
   "K.A.T.A. White Belt": {
-    issuing_body: "CSGA",
+    issuing_body: "MEOK",
     renewal_years: 2,
     recognition: "Foundation level, BMCC partnership",
     impact: "Entry to K.A.T.A. progression system",
@@ -400,7 +400,7 @@ const CERT_SPECS: { [key: string]: CertSpec } = {
     prep_weeks: 4,
   },
   "K.A.T.A. Yellow Belt": {
-    issuing_body: "CSGA",
+    issuing_body: "MEOK",
     renewal_years: 2,
     recognition: "Intermediate level, practical skills",
     impact: "Qualification for intermediate security roles",
@@ -439,7 +439,7 @@ const CERT_SPECS: { [key: string]: CertSpec } = {
     prep_weeks: 6,
   },
   "K.A.T.A. Orange Belt": {
-    issuing_body: "CSGA",
+    issuing_body: "MEOK",
     renewal_years: 2,
     recognition: "Advanced level, specialized skills",
     impact: "Qualification for specialist roles",
@@ -487,7 +487,7 @@ const CERT_SPECS: { [key: string]: CertSpec } = {
     prep_weeks: 8,
   },
   "K.A.T.A. Red Belt": {
-    issuing_body: "CSGA",
+    issuing_body: "MEOK",
     renewal_years: 2,
     recognition: "Expert/Master level",
     impact: "Qualification for expert and leadership roles",

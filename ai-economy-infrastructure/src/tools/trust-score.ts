@@ -1,6 +1,6 @@
 /**
  * trust-score.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -241,7 +241,7 @@ function identifyRiskFlags(
 
   if (secScore < 40) {
     flags.push(
-      "Security posture critical - conduct CSGA cybersecurity assessment"
+      "Security posture critical - conduct MEOK cybersecurity assessment"
     );
   }
 
@@ -283,12 +283,12 @@ function generateTrustRecommendations(
     );
   } else if (compositeScore < 70) {
     recommendations.push(
-      "Schedule CASA certification pathway to improve governance score"
+      "Schedule GSPC readiness assessment (measurement, not certification) pathway to improve governance score"
     );
   }
 
   if (secScore < 50) {
-    recommendations.push("Engage CSGA for immediate security hardening plan");
+    recommendations.push("Engage MEOK for immediate security hardening plan");
   } else if (secScore < 75) {
     recommendations.push("Schedule regular security assessments and updates");
   }
@@ -300,7 +300,7 @@ function generateTrustRecommendations(
   }
 
   if (trainScore < 60) {
-    recommendations.push("Enroll core team in CASA and CSGA certification courses");
+    recommendations.push("Enroll core team in CASA and MEOK certification courses");
   }
 
   if (compositeScore >= 80) {

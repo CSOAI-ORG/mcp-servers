@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/context7-docs",
+  "name": "@meok-labs/context7-docs",
   "version": "1.0.0",
   "description": "Context-aware documentation search and retrieval with semantic understanding and cross-reference capabilities.",
   "main": "dist/index.js",

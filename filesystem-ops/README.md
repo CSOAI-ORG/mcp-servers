@@ -1,4 +1,4 @@
-# @csgaglobal/filesystem-ops
+# @meok-labs/filesystem-ops
 
 File system operations with directory management, file search, bulk operations, and integrity verification.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/filesystem-ops
+npm install @meok-labs/filesystem-ops
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/filesystem-ops";
+import { createServer } from "@meok-labs/filesystem-ops";
 
 const server = createServer({
   // Configuration options

@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/fetch-http",
+  name: "@meok-labs/fetch-http",
   version: "1.0.0",
   description: "HTTP request management with API testing, response analysis, and automated endpoint monitoring."
 });
@@ -66,7 +66,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/fetch-http MCP server running on stdio");
+  console.error("@meok-labs/fetch-http MCP server running on stdio");
 }
 
 main().catch((error) => {

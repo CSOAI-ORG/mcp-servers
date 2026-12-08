@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/fetch-http",
+  "name": "@meok-labs/fetch-http",
   "version": "1.0.0",
   "description": "HTTP request management with API testing, response analysis, and automated endpoint monitoring.",
   "main": "dist/index.js",

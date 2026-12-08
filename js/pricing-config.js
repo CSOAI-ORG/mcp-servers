@@ -3,7 +3,7 @@
  * ══════════════════════════════════════════════════════════════
  * Single source of truth for all Stripe products, prices, memberships,
  * individual MCP pricing (LVP/MVP/HVP), ecosystem bundles, COBOL Bridge,
- * CASA certifications, credit packs, and usage-based overage billing.
+ * GSPC readiness assessment (measurement, not certification)s, credit packs, and usage-based overage billing.
  *
  * SETUP: Replace all 'price_*' / 'prod_*' placeholders with real Stripe IDs
  *        from your Stripe Dashboard → Products → Prices
@@ -247,7 +247,7 @@ const MEOK AI_PRICING = {
   mcpCatalog: {
     // ── CORE TIER (All memberships) ──────────────────────
     'csoai-governance':      { name: 'CSOAI Governance',      class: 'mvp', sector: 'core', stripeProd: 'prod_U3nJEsLO32KyWP' },
-    'casa-certification':    { name: 'CASA Certification',     class: 'hvp', sector: 'core', stripeProd: 'prod_U3nJjim69JW2wK' },
+    'casa-certification':    { name: 'GSPC readiness assessment (measurement, not certification)',     class: 'hvp', sector: 'core', stripeProd: 'prod_U3nJjim69JW2wK' },
     'meok-standards':        { name: 'MEOK AI Standards',         class: 'mvp', sector: 'core', stripeProd: 'prod_U3nJTLMmnhLT6q' },
     'proofof-ai':            { name: 'PROOFOF.ai',             class: 'mvp', sector: 'core', stripeProd: 'prod_U3nJLTK54410Q8' },
     'oneos-education':       { name: 'OneOS Education',        class: 'lvp', sector: 'core', stripeProd: 'prod_U3nJTXjKcfPYmO' },
@@ -511,7 +511,7 @@ const MEOK AI_PRICING = {
   },
 
   // ═══════════════════════════════════════════════════════════
-  //  CASA CERTIFICATION (One-time assessments)
+  //  GSPC readiness assessment (measurement, not certification) (One-time assessments)
   // ═══════════════════════════════════════════════════════════
   casaCertification: {
     ca10: {
