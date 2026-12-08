@@ -1,13 +1,13 @@
 # Threat Intelligence MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Threat intelligence platform for IOC management, threat feed aggregation, and cyber threat analysis.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/threat-intelligence
+npx @smithery/cli install @meok-labs/threat-intelligence
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "threat-intelligence": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/threat-intelligence"]
+      "args": ["-y", "@meok-labs/threat-intelligence"]
     }
   }
 }

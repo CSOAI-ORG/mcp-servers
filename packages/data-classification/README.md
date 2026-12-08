@@ -1,13 +1,13 @@
 # Data Classification MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Automated data classification and labeling with sensitivity detection, PII scanning, and data governance tagging.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/data-classification
+npx @smithery/cli install @meok-labs/data-classification
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "data-classification": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/data-classification"]
+      "args": ["-y", "@meok-labs/data-classification"]
     }
   }
 }

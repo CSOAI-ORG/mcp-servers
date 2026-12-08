@@ -1,6 +1,6 @@
 /**
  * casa-assess.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -286,7 +286,7 @@ function generateCertificationPathway(tier: CasaTier, crosswalks: string[]): str
 
   // Final phase
   pathway.push("Phase 6: Certification and Ongoing Compliance");
-  pathway.push("- Obtain CASA certification");
+  pathway.push("- Obtain GSPC readiness assessment (measurement, not certification)");
   pathway.push("- Maintain documentation and audit trails");
   pathway.push("- Continue monitoring and reporting");
 

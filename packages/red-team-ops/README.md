@@ -1,13 +1,13 @@
 # Red Team Ops MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 AI red team operations toolkit for adversarial testing, vulnerability discovery, and security assessment of AI systems.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/red-team-ops
+npx @smithery/cli install @meok-labs/red-team-ops
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "red-team-ops": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/red-team-ops"]
+      "args": ["-y", "@meok-labs/red-team-ops"]
     }
   }
 }

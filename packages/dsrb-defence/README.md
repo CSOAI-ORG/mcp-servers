@@ -1,13 +1,13 @@
 # Dsrb Defence MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Defence Standards Review Board compliance toolkit for military AI systems with STANAG alignment and NATO interoperability.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/dsrb-defence
+npx @smithery/cli install @meok-labs/dsrb-defence
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "dsrb-defence": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/dsrb-defence"]
+      "args": ["-y", "@meok-labs/dsrb-defence"]
     }
   }
 }

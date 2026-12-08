@@ -1,13 +1,13 @@
 # Compliance Audit MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Automated compliance auditing across regulatory frameworks including SOC2, GDPR, HIPAA, and industry standards.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/compliance-audit
+npx @smithery/cli install @meok-labs/compliance-audit
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "compliance-audit": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/compliance-audit"]
+      "args": ["-y", "@meok-labs/compliance-audit"]
     }
   }
 }

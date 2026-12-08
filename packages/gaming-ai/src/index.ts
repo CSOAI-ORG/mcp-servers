@@ -3,8 +3,8 @@
  * csoai-gaming-ai-mcp
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * LEGAL NOTICE: This software is provided for informational and advisory
  * purposes only. It does not constitute legal, regulatory, or professional
@@ -199,7 +199,7 @@ WORKFLOW:
 2. Run matchmaking_ai_assessment → Fairness and dark pattern check
 3. Run game_content_moderation → UGC and chat safety compliance
 4. Run generative_ai_gaming → AI content creation risks
-5. Cross-reference with CSOAI governance server for CASA certification
+5. Cross-reference with CSOAI governance server for GSPC readiness assessment (measurement, not certification)
 
 RESOURCES:
 - gaming://regulations/index — Complete regulatory landscape

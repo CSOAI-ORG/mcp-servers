@@ -1,13 +1,13 @@
 # Incident Response MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Security incident response automation with triage, investigation, containment, and post-incident analysis workflows.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/incident-response
+npx @smithery/cli install @meok-labs/incident-response
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "incident-response": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/incident-response"]
+      "args": ["-y", "@meok-labs/incident-response"]
     }
   }
 }

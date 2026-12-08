@@ -4,8 +4,8 @@
  * THE CMMC FOR AI GOVERNANCE
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global / CA3O (Chris Olden Framework). All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs / CA3O (Chris Olden Framework). All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * CA3O is to AI what CMMC is to cybersecurity: a tiered maturity-based
  * certification framework. But unlike CMMC's point-in-time audits,
@@ -104,7 +104,7 @@ server.resource(
     const text = `CA3O — CERTIFIED AI ASSURANCE & ACCOUNTABILITY ORGANIZATION
 THE CMMC FOR AI GOVERNANCE
 
-Founded by Chris Olden in partnership with CSGA Global / CSOAI.
+Founded by Chris Olden in partnership with MEOK AI Labs / CSOAI.
 
 ═══════════════════════════════════════════════════════════════
 

@@ -1,13 +1,13 @@
 # Cloud Security MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Multi-cloud security posture management with vulnerability scanning, compliance checking, and threat detection.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/cloud-security
+npx @smithery/cli install @meok-labs/cloud-security
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "cloud-security": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/cloud-security"]
+      "args": ["-y", "@meok-labs/cloud-security"]
     }
   }
 }

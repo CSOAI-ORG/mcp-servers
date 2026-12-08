@@ -3,8 +3,8 @@
  * @csoai/cobol-bridge
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * COBOL-to-AI Bridge — Enabling legacy mainframe enterprises to integrate
  * with modern AI governance infrastructure. Perfectly timed: Anthropic's COBOL
