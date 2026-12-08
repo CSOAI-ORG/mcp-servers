@@ -1,4 +1,4 @@
-# @csgaglobal/slack-messaging
+# @meok-labs/slack-messaging
 
 Slack workspace integration for messaging, channel management, and workflow automation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/slack-messaging
+npm install @meok-labs/slack-messaging
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/slack-messaging";
+import { createServer } from "@meok-labs/slack-messaging";
 
 const server = createServer({
   // Configuration options

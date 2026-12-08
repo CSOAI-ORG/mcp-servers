@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/sqlite-db",
+  name: "@meok-labs/sqlite-db",
   version: "1.0.0",
   description: "SQLite database operations with query execution, schema management, data import/export, and database analysis."
 });
@@ -102,7 +102,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/sqlite-db MCP server running on stdio");
+  console.error("@meok-labs/sqlite-db MCP server running on stdio");
 }
 
 main().catch((error) => {

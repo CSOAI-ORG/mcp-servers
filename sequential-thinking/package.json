@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/sequential-thinking",
+  "name": "@meok-labs/sequential-thinking",
   "version": "1.0.0",
   "description": "Structured sequential thinking and reasoning framework for complex problem decomposition and multi-step analysis.",
   "main": "dist/index.js",

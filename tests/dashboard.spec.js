@@ -18,20 +18,20 @@ test.describe('Dashboard', () => {
 
     test('login with email shows dashboard content', async ({ page }) => {
       await page.goto('/dashboard.html');
-      await page.fill('input[type="email"], input[placeholder*="email" i]', 'pro@csga.org');
+      await page.fill('input[type="email"], input[placeholder*="email" i]', 'nicholas@csoai.org');
       await page.click('button:has-text("Log"), button:has-text("Sign"), button:has-text("Enter")');
 
       // Overlay should hide
       await expect(page.locator('.login-overlay')).not.toBeVisible({ timeout: 5000 });
       // Email should appear somewhere
-      await expect(page.getByText('pro@csga.org')).toBeVisible();
+      await expect(page.getByText('nicholas@csoai.org')).toBeVisible();
     });
 
     test('detects tier from email keyword', async ({ page }) => {
       const cases = [
-        { email: 'starter@csga.org', tier: /Starter/i },
-        { email: 'pro@csga.org', tier: /Professional/i },
-        { email: 'enterprise@csga.org', tier: /Enterprise/i },
+        { email: 'nicholas@csoai.org', tier: /Starter/i },
+        { email: 'nicholas@csoai.org', tier: /Professional/i },
+        { email: 'nicholas@csoai.org', tier: /Enterprise/i },
         { email: 'random@example.com', tier: /Community/i },
       ];
 
@@ -47,19 +47,19 @@ test.describe('Dashboard', () => {
 
     test('session persists after reload', async ({ page }) => {
       await page.goto('/dashboard.html');
-      await page.fill('input[type="email"], input[placeholder*="email" i]', 'pro@csga.org');
+      await page.fill('input[type="email"], input[placeholder*="email" i]', 'nicholas@csoai.org');
       await page.click('button:has-text("Log"), button:has-text("Sign"), button:has-text("Enter")');
-      await expect(page.getByText('pro@csga.org')).toBeVisible();
+      await expect(page.getByText('nicholas@csoai.org')).toBeVisible();
 
       await page.reload();
-      await expect(page.getByText('pro@csga.org')).toBeVisible({ timeout: 5000 });
+      await expect(page.getByText('nicholas@csoai.org')).toBeVisible({ timeout: 5000 });
     });
 
     test('logout clears session', async ({ page }) => {
       await page.goto('/dashboard.html');
-      await page.fill('input[type="email"], input[placeholder*="email" i]', 'pro@csga.org');
+      await page.fill('input[type="email"], input[placeholder*="email" i]', 'nicholas@csoai.org');
       await page.click('button:has-text("Log"), button:has-text("Sign"), button:has-text("Enter")');
-      await expect(page.getByText('pro@csga.org')).toBeVisible();
+      await expect(page.getByText('nicholas@csoai.org')).toBeVisible();
 
       await page.click('button:has-text("Logout"), button:has-text("Sign Out"), a:has-text("Logout")');
       await expect(page.locator('.login-overlay, [class*="login"]').first()).toBeVisible({ timeout: 5000 });
@@ -70,7 +70,7 @@ test.describe('Dashboard', () => {
   test.describe('Dashboard Content (logged in)', () => {
     test.beforeEach(async ({ page }) => {
       await page.goto('/dashboard.html');
-      await page.fill('input[type="email"], input[placeholder*="email" i]', 'pro@csga.org');
+      await page.fill('input[type="email"], input[placeholder*="email" i]', 'nicholas@csoai.org');
       await page.click('button:has-text("Log"), button:has-text("Sign"), button:has-text("Enter")');
       await page.waitForTimeout(1000);
     });

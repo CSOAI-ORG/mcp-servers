@@ -1,4 +1,4 @@
-# @csgaglobal/sentry-monitoring
+# @meok-labs/sentry-monitoring
 
 Sentry error monitoring integration for issue tracking, performance monitoring, and release management.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/sentry-monitoring
+npm install @meok-labs/sentry-monitoring
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/sentry-monitoring";
+import { createServer } from "@meok-labs/sentry-monitoring";
 
 const server = createServer({
   // Configuration options

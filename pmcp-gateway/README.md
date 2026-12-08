@@ -1,4 +1,4 @@
-# @csgaglobal/pmcp-gateway
+# @meok-labs/pmcp-gateway
 
 MCP Protocol Gateway for routing, load balancing, and managing multiple MCP server connections.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/pmcp-gateway
+npm install @meok-labs/pmcp-gateway
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/pmcp-gateway";
+import { createServer } from "@meok-labs/pmcp-gateway";
 
 const server = createServer({
   // Configuration options

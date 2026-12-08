@@ -1,4 +1,4 @@
-# @csgaglobal/playwright-browser
+# @meok-labs/playwright-browser
 
 Browser automation with Playwright for web testing, scraping, screenshot capture, and end-to-end workflow automation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/playwright-browser
+npm install @meok-labs/playwright-browser
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/playwright-browser";
+import { createServer } from "@meok-labs/playwright-browser";
 
 const server = createServer({
   // Configuration options

@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/sqlite-db",
+  "name": "@meok-labs/sqlite-db",
   "version": "1.0.0",
   "description": "SQLite database operations with query execution, schema management, data import/export, and database analysis.",
   "main": "dist/index.js",

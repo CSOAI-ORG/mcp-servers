@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/puppeteer-headless",
+  "name": "@meok-labs/puppeteer-headless",
   "version": "1.0.0",
   "description": "Headless Chrome automation with Puppeteer for web scraping, PDF generation, and automated browser interactions.",
   "main": "dist/index.js",

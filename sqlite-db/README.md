@@ -1,4 +1,4 @@
-# @csgaglobal/sqlite-db
+# @meok-labs/sqlite-db
 
 SQLite database operations with query execution, schema management, data import/export, and database analysis.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/sqlite-db
+npm install @meok-labs/sqlite-db
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/sqlite-db";
+import { createServer } from "@meok-labs/sqlite-db";
 
 const server = createServer({
   // Configuration options

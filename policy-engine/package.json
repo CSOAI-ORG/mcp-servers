@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/policy-engine",
+  "name": "@meok-labs/policy-engine",
   "version": "1.0.0",
   "description": "Policy-as-code engine for defining, evaluating, and enforcing organizational policies across AI systems and infrastructure.",
   "main": "dist/index.js",

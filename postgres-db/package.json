@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/postgres-db",
+  "name": "@meok-labs/postgres-db",
   "version": "1.0.0",
   "description": "PostgreSQL database management with query execution, schema management, performance monitoring, and backup operations.",
   "main": "dist/index.js",

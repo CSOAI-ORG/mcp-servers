@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/policy-engine",
+  name: "@meok-labs/policy-engine",
   version: "1.0.0",
   description: "Policy-as-code engine for defining, evaluating, and enforcing organizational policies across AI systems and infrastructure."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/policy-engine MCP server running on stdio");
+  console.error("@meok-labs/policy-engine MCP server running on stdio");
 }
 
 main().catch((error) => {

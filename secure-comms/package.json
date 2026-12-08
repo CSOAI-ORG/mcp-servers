@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/secure-comms",
+  "name": "@meok-labs/secure-comms",
   "version": "1.0.0",
   "description": "Secure communications toolkit with encrypted messaging, key management, and secure channel establishment.",
   "main": "dist/index.js",

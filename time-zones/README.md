@@ -1,4 +1,4 @@
-# @csgaglobal/time-zones
+# @meok-labs/time-zones
 
 Time zone management with conversion, scheduling across zones, and meeting time optimization.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/time-zones
+npm install @meok-labs/time-zones
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/time-zones";
+import { createServer } from "@meok-labs/time-zones";
 
 const server = createServer({
   // Configuration options
