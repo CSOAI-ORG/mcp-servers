@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/red-team-ops",
+  "name": "@meok-labs/red-team-ops",
   "version": "1.0.0",
   "description": "AI red team operations toolkit for adversarial testing, vulnerability discovery, and security assessment of AI systems.",
   "main": "dist/index.js",

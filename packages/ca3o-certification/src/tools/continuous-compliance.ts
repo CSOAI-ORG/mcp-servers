@@ -1,6 +1,6 @@
 /**
  * continuous-compliance.ts — CA3O Continuous Compliance Monitor
- * Copyright (c) 2026 CSGA Global / CA3O. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs / CA3O. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T09:00:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  *

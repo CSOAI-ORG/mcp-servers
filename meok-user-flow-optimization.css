@@ -152,7 +152,7 @@ body {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%) scale(0.9);
-    background: var(--csga-dark);
+    background: var(--meok-dark);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     padding: 32px;
@@ -178,7 +178,7 @@ body {
     bottom: 100%;
     left: 50%;
     transform: translateX(-50%);
-    background: var(--csga-dark);
+    background: var(--meok-dark);
     color: white;
     padding: 8px 12px;
     border-radius: 6px;
@@ -203,7 +203,7 @@ body {
     position: absolute;
     top: -40px;
     left: 6px;
-    background: var(--csga-primary);
+    background: var(--meok-primary);
     color: white;
     padding: 8px;
     text-decoration: none;

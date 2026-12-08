@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/filesystem-ops",
+  name: "@meok-labs/filesystem-ops",
   version: "1.0.0",
   description: "File system operations with directory management, file search, bulk operations, and integrity verification."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/filesystem-ops MCP server running on stdio");
+  console.error("@meok-labs/filesystem-ops MCP server running on stdio");
 }
 
 main().catch((error) => {

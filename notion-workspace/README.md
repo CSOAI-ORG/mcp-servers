@@ -1,4 +1,4 @@
-# @csgaglobal/notion-workspace
+# @meok-labs/notion-workspace
 
 Notion workspace integration for page management, database operations, and collaborative content workflows.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/notion-workspace
+npm install @meok-labs/notion-workspace
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/notion-workspace";
+import { createServer } from "@meok-labs/notion-workspace";
 
 const server = createServer({
   // Configuration options

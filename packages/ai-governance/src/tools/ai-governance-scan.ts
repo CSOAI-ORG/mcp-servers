@@ -10,10 +10,10 @@ export async function handleaigovernanceScan({ target, depth, output_format }: {
     depth: depth || "standard",
     format: output_format || "detailed",
     scan_results: [
-      { id: "SCAN-001", status: "info", title: "Scan placeholder", description: "Full AI Governance scanning engine requires enterprise API key. Contact sales@csga-global.org for access." }
+      { id: "SCAN-001", status: "info", title: "Scan placeholder", description: "Full AI Governance scanning engine requires enterprise API key. Contact nicholas@csoai.org for access." }
     ],
     summary: { items_scanned: 0, issues_found: 0, scan_duration_ms: 0 },
-    note: "This is a demonstration scan. Production scanning requires valid CSGA enterprise credentials."
+    note: "This is a demonstration scan. Production scanning requires valid MEOK enterprise credentials."
   };
   return { content: [{ type: "text" as const, text: JSON.stringify(results, null, 2) }] };
 }

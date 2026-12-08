@@ -61,7 +61,7 @@ function testPerformanceEnhancements() {
     serviceWorker: 'serviceWorker' in navigator,
     intersectionObserver: 'IntersectionObserver' in window,
     performanceAPI: 'performance' in window,
-    localStorageCache: 'localStorage' in window && window.MEOK AICache,
+    localStorageCache: 'localStorage' in window && window.MEOKAICache,
     resourceHints: !!document.querySelector('link[rel="preload"], link[rel="prefetch"]')
   };
   
@@ -82,7 +82,7 @@ function testDashboardNavigation() {
   
   const dashboardElements = {
     sideNavigation: !!document.getElementById('dashboard-sidenav'),
-    navigationScript: !!window.MEOK AIIntegration,
+    navigationScript: !!window.MEOKAIIntegration,
     mobileToggle: !!document.getElementById('mobile-nav-toggle'),
     navItems: document.querySelectorAll('.nav-item').length > 0,
     responsiveDesign: CSS.supports('transform', 'translateX(-100%)')
@@ -253,7 +253,7 @@ function testComponentLoading() {
 setTimeout(testComponentLoading, 1000);
 
 // Export test functions for manual testing
-window.MEOK AITests = {
+window.MEOKAITests = {
   testAnimations: testAdvancedAnimations,
   testMobile: testMobileOptimizations,
   testPerformance: testPerformanceEnhancements,
@@ -314,5 +314,5 @@ testCSS.innerHTML = `
 document.head.appendChild(testCSS);
 
 console.log('🎯 MEOK AI Integration Test System Loaded');
-console.log('💡 Use window.MEOK AITests to run individual tests');
+console.log('💡 Use window.MEOKAITests to run individual tests');
 console.log('🚀 Full integration test will run automatically');

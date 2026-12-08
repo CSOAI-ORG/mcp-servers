@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/compliance-audit",
+  "name": "@meok-labs/compliance-audit",
   "version": "1.0.0",
   "description": "Automated compliance auditing across regulatory frameworks including SOC2, GDPR, HIPAA, and industry standards.",
   "main": "dist/index.js",

@@ -1,4 +1,4 @@
-# @csgaglobal/git-operations
+# @meok-labs/git-operations
 
 Git repository management with branch operations, commit analysis, merge conflict resolution, and workflow automation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/git-operations
+npm install @meok-labs/git-operations
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/git-operations";
+import { createServer } from "@meok-labs/git-operations";
 
 const server = createServer({
   // Configuration options

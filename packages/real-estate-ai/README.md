@@ -1,6 +1,6 @@
 # Real Estate Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in real estate. Covers automated valuation, tenant screening, fair housing, advertising targeting, and smart building management.
 

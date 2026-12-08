@@ -1,4 +1,4 @@
-# @csgaglobal/vercel-deploy
+# @meok-labs/vercel-deploy
 
 Vercel deployment management with project configuration, deployment monitoring, and domain management.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/vercel-deploy
+npm install @meok-labs/vercel-deploy
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/vercel-deploy";
+import { createServer } from "@meok-labs/vercel-deploy";
 
 const server = createServer({
   // Configuration options

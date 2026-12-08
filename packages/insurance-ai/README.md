@@ -1,6 +1,6 @@
 # Insurance Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in insurance underwriting, claims, and pricing. Covers algorithmic fairness, anti-discrimination, EU AI Act, state regulations, and actuarial standards.
 

@@ -1,6 +1,6 @@
 /**
  * data-pipeline.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -93,7 +93,7 @@ function getMetricsForSource(
       "audit_completions",
       "certification_renewals",
     ],
-    "csga-cybersecurity": [
+    "meok-cybersecurity": [
       "security_assessments",
       "incidents_reported",
       "remediations_completed",
@@ -199,7 +199,7 @@ function generateAggregatedInsights(
         value: Math.floor(Math.random() * 200) + 50,
       },
       {
-        mcp: "csga-cybersecurity",
+        mcp: "meok-cybersecurity",
         metric: "security_assessments",
         value: Math.floor(Math.random() * 300) + 75,
       },

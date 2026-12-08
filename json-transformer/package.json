@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/json-transformer",
+  "name": "@meok-labs/json-transformer",
   "version": "1.0.0",
   "description": "JSON data transformation with schema validation, format conversion, path querying, and structural mapping.",
   "main": "dist/index.js",

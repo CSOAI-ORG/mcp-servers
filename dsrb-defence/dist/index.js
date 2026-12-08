@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/dsrb-defence",
+  name: "@meok-labs/dsrb-defence",
   version: "1.0.0",
   description: "Defence Standards Review Board compliance toolkit for military AI systems with STANAG alignment and NATO interoperability."
 });
@@ -102,7 +102,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/dsrb-defence MCP server running on stdio");
+  console.error("@meok-labs/dsrb-defence MCP server running on stdio");
 }
 
 main().catch((error) => {

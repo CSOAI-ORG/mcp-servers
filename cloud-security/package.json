@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/cloud-security",
+  "name": "@meok-labs/cloud-security",
   "version": "1.0.0",
   "description": "Multi-cloud security posture management with vulnerability scanning, compliance checking, and threat detection.",
   "main": "dist/index.js",

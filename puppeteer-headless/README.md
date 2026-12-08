@@ -1,4 +1,4 @@
-# @csgaglobal/puppeteer-headless
+# @meok-labs/puppeteer-headless
 
 Headless Chrome automation with Puppeteer for web scraping, PDF generation, and automated browser interactions.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/puppeteer-headless
+npm install @meok-labs/puppeteer-headless
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/puppeteer-headless";
+import { createServer } from "@meok-labs/puppeteer-headless";
 
 const server = createServer({
   // Configuration options

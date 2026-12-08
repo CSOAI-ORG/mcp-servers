@@ -18,7 +18,7 @@
 // All prices in GBP. Links go directly to Stripe hosted checkout.
 // ============================================================
 
-const MEOK AI_CHECKOUT_LINKS = {
+const MEOK_AI_CHECKOUT_LINKS = {
 
   // ── MEMBERSHIP TIERS ──────────────────────────────────────
   community: null, // Free tier — no payment needed
@@ -41,7 +41,7 @@ const MEOK AI_CHECKOUT_LINKS = {
   cobol_pro: 'https://buy.stripe.com/bJe6oJ2MpbE4bRQ5KBdMI0e',         // £2,499/mo
   cobol_enterprise: 'https://buy.stripe.com/eVq7sN5YBdMc8FE5KBdMI0f',   // £4,999/mo
 
-  // ── CASA CERTIFICATIONS ───────────────────────────────────
+  // ── GSPC readiness assessment (measurement, not certification)S ───────────────────────────────────
   casa_ca10: 'https://buy.stripe.com/6oU8wRbiVcI8dZY5KBdMI0t',   // £2,500 one-time
   casa_ca20: 'https://buy.stripe.com/3cI7sNev723u2hga0RdMI0u',   // £7,500 one-time
   casa_ca30: 'https://buy.stripe.com/00w4gBaeRgYo7BA1uldMI0v',   // £15,000 one-time
@@ -64,7 +64,7 @@ const MEOK AI_CHECKOUT_LINKS = {
 // ============================================================
 
 function handleCheckout(productKey) {
-  const link = MEOK AI_CHECKOUT_LINKS[productKey];
+  const link = MEOK_AI_CHECKOUT_LINKS[productKey];
 
   // Free tier → scroll to sign-up or redirect to registration
   if (productKey === 'community') {
@@ -87,8 +87,8 @@ function initiateStripeCheckout(productKey) {
   handleCheckout(productKey);
 }
 
-// Also override csga_checkout if it exists
-function csga_checkout(productKey) {
+// Also override meok_checkout if it exists
+function meok_checkout(productKey) {
   handleCheckout(productKey);
 }
 

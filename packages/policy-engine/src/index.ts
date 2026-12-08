@@ -3,8 +3,8 @@
  * csoai-policy-engine-mcp
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * License: CC0-1.0 (Creative Commons Zero v1.0 Universal)
  * Build Timestamp: 2026-02-28T12:30:00Z

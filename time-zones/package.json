@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/time-zones",
+  "name": "@meok-labs/time-zones",
   "version": "1.0.0",
   "description": "Time zone management with conversion, scheduling across zones, and meeting time optimization.",
   "main": "dist/index.js",

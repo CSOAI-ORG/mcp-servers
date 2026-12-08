@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/slack-messaging",
+  "name": "@meok-labs/slack-messaging",
   "version": "1.0.0",
   "description": "Slack workspace integration for messaging, channel management, and workflow automation.",
   "main": "dist/index.js",

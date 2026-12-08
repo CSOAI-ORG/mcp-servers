@@ -35,4 +35,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
-[1.0.0]: https://github.com/csgaglobal/meok-global/releases/tag/v1.0.0
+[1.0.0]: https://github.com/CSOAI-ORG/mcp-servers/releases/tag/v1.0.0

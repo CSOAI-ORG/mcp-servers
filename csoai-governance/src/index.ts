@@ -3,8 +3,8 @@
  * csoai-governance-mcp
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * LEGAL NOTICE: This software is provided for informational and advisory
  * purposes only. It does not constitute legal, regulatory, or professional
@@ -248,7 +248,7 @@ This resource provides access to 25 comprehensive crosswalk mappings covering ma
 
 ${crosswalkIds.map(id => `- ${id}`).join("\n")}
 
-These crosswalks map each framework to CASA certification tiers, identify compliance gaps, and provide recommended actions for achieving compliance with multiple international standards.
+These crosswalks map each framework to GSPC readiness assessment (measurement, not certification) tiers, identify compliance gaps, and provide recommended actions for achieving compliance with multiple international standards.
 
 Use the crosswalk_lookup tool to retrieve detailed information about any specific framework.`;
     return {

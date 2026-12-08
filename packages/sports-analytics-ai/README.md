@@ -1,6 +1,6 @@
 # Sports Analytics Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in sports. Covers performance analytics, betting/integrity, athlete biometrics, fan engagement, and anti-doping monitoring.
 

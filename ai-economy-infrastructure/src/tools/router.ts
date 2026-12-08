@@ -1,6 +1,6 @@
 /**
  * router.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -102,7 +102,7 @@ function generateRoutingReason(mcpId: string, _query: string): string {
     "csoai-governance":
       "Core governance framework assessment and risk classification",
     "casa-certification": "Certification tier assessment and compliance pathway",
-    "csga-cybersecurity":
+    "meok-cybersecurity":
       "Security posture evaluation and threat analysis",
     "quantra-quantum":
       "Post-quantum cryptography readiness and quantum threats",
@@ -135,7 +135,7 @@ function generateExpectedOutputs(routingPath: string[]): string[] {
       "Certification pathway",
       "Timeline estimate",
     ],
-    "csga-cybersecurity": [
+    "meok-cybersecurity": [
       "Security assessment",
       "Threat analysis",
       "Remediation plan",

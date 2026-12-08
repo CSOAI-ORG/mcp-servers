@@ -12,14 +12,14 @@
 <p align="center">
   <a href="https://meok-global.vercel.app"><img src="https://img.shields.io/badge/Platform-Live-00c853?style=flat-square" alt="Live" /></a>
   <img src="https://img.shields.io/badge/MCP_Servers-70-CC0000?style=flat-square" alt="70 MCPs" />
-  <a href="https://github.com/csgaglobal/meok-global/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT" /></a>
+  <a href="https://github.com/CSOAI-ORG/mcp-servers/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT" /></a>
 </p>
 
 ---
 
 ### What We Do
 
-MEOK AI Labs (Cyber Security Global Alliance) builds open-source and enterprise MCP (Model Context Protocol) servers for AI governance, cybersecurity, compliance auditing, and defence intelligence. Our 70-server ecosystem integrates with Claude, ChatGPT, Cursor, and any MCP-compatible client — deployed on [Smithery.ai](https://smithery.ai) for one-click installation.
+MEOK AI Labs (MEOK AI Labs) builds open-source and enterprise MCP (Model Context Protocol) servers for AI governance, cybersecurity, compliance auditing, and defence intelligence. Our 70-server ecosystem integrates with Claude, ChatGPT, Cursor, and any MCP-compatible client — deployed on [Smithery.ai](https://smithery.ai) for one-click installation.
 
 We are the platform division of **MEOK AI's CSOAI (UK) Division**, a non-profit certification body focused on international AI governance standards and cybersecurity certification.
 
@@ -38,7 +38,7 @@ We are the platform division of **MEOK AI's CSOAI (UK) Division**, a non-profit 
 ### Quick Start
 
 ```bash
-npx @smithery/cli install @csgaglobal/mcp-threat-intelligence --client claude
+npx @smithery/cli install @meok-labs/mcp-threat-intelligence --client claude
 ```
 
 ### Pricing
@@ -59,8 +59,8 @@ Individual MCP pricing: LVP $9/mo · MVP $29/mo · HVP $79/mo
 - [Platform & Pricing](https://meok-global.vercel.app) — Full ecosystem, documentation, and pricing
 - [MCP Catalog](https://meok-global.vercel.app/catalog) — Browse all 70 MCP servers
 - [Smithery](https://smithery.ai) — One-click installation for Claude, Cursor, and more
-- [Contributing](https://github.com/csgaglobal/meok-global/blob/main/CONTRIBUTING.md) — How to contribute
-- [Security Policy](https://github.com/csgaglobal/meok-global/blob/main/SECURITY.md) — Responsible disclosure
+- [Contributing](https://github.com/CSOAI-ORG/mcp-servers/blob/main/CONTRIBUTING.md) — How to contribute
+- [Security Policy](https://github.com/CSOAI-ORG/mcp-servers/blob/main/SECURITY.md) — Responsible disclosure
 - [Contact](https://meok-global.vercel.app/contact) — Enterprise and sovereign enquiries
 
 ---

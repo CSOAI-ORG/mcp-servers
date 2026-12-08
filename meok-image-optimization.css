@@ -40,14 +40,14 @@ img[loading="lazy"] {
     height: 300px;
     object-fit: cover;
     border-radius: 50%;
-    border: 4px solid var(--csga-primary);
+    border: 4px solid var(--meok-primary);
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
 }
 
 .team-photo:hover {
     transform: scale(1.05);
-    border-color: var(--csga-accent);
+    border-color: var(--meok-accent);
     box-shadow: 0 20px 25px -5px rgba(49, 130, 206, 0.2);
 }
 
@@ -149,7 +149,7 @@ img::before {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, var(--csga-darker), var(--csga-dark));
+    background: linear-gradient(135deg, var(--meok-darker), var(--meok-dark));
     border-radius: inherit;
 }
 
@@ -159,7 +159,7 @@ img::after {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    color: var(--csga-gray-400);
+    color: var(--meok-gray-400);
     font-size: 14px;
     font-weight: 500;
 }

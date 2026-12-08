@@ -1,6 +1,6 @@
 /**
  * incident-command.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -70,7 +70,7 @@ function generateIncidentResponse(input: IncidentInput): IncidentResponseOutput 
 
 function getResponsibleMcps(incidentType: string): string[] {
   const mcpMap: Record<string, string[]> = {
-    cyber: ["csga-cybersecurity", "proofof-verification", "csoai-governance"],
+    cyber: ["meok-cybersecurity", "proofof-verification", "csoai-governance"],
     ai_safety: [
       "csoai-governance",
       "casa-certification",
@@ -82,10 +82,10 @@ function getResponsibleMcps(incidentType: string): string[] {
       "cso-pharma",
       "dao-defence",
     ],
-    quantum_threat: ["quantra-quantum", "csga-cybersecurity"],
+    quantum_threat: ["quantra-quantum", "meok-cybersecurity"],
     multi_domain: [
       "csoai-governance",
-      "csga-cybersecurity",
+      "meok-cybersecurity",
       "quantra-quantum",
       "casa-certification",
     ],
@@ -128,14 +128,14 @@ function buildResponsePlan(
   if (incidentType === "cyber" || incidentType === "multi_domain") {
     actions.push({
       action: "Activate security incident response team",
-      mcp: "csga-cybersecurity",
+      mcp: "meok-cybersecurity",
       timeline: "15 minutes",
       dependencies: ["incident_investigation"],
     });
 
     actions.push({
       action: "Conduct forensic analysis",
-      mcp: "csga-cybersecurity",
+      mcp: "meok-cybersecurity",
       timeline: "1-2 hours",
       dependencies: ["security_team_activation"],
     });
@@ -212,7 +212,7 @@ function buildCoordinatedActions(
 
   if (incidentType === "cyber") {
     actions.push({
-      mcp_server: "csga-cybersecurity",
+      mcp_server: "meok-cybersecurity",
       action: "Threat analysis and containment",
       expected_output: "IOCs, containment strategy, impact assessment",
     });
@@ -271,7 +271,7 @@ function buildCoordinatedActions(
     });
 
     actions.push({
-      mcp_server: "csga-cybersecurity",
+      mcp_server: "meok-cybersecurity",
       action: "Immediate cryptographic remediation",
       expected_output: "Temporary mitigations, upgrade plan",
     });

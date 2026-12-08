@@ -3,14 +3,14 @@
 
 :root {
   /* MEOK AI Professional Brand Colors */
-  --csga-primary: #3182ce;
-  --csga-secondary: #1e40af;
-  --csga-dark: #1a202c;
-  --csga-light: #f7fafc;
-  --csga-success: #059669;
-  --csga-warning: #d97706;
-  --csga-danger: #dc2626;
-  --csga-neutral: #6b7280;
+  --meok-primary: #3182ce;
+  --meok-secondary: #1e40af;
+  --meok-dark: #1a202c;
+  --meok-light: #f7fafc;
+  --meok-success: #059669;
+  --meok-warning: #d97706;
+  --meok-danger: #dc2626;
+  --meok-neutral: #6b7280;
   
   /* Professional Typography */
   --font-heading: 'Space Grotesk', system-ui, sans-serif;
@@ -40,7 +40,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+  background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
   border-radius: var(--radius-md);
   color: white;
   font-family: var(--font-heading);
@@ -132,26 +132,26 @@
 
 /* Professional Color Variants */
 .professional-icon--success {
-  background: linear-gradient(135deg, var(--csga-success), #047857);
+  background: linear-gradient(135deg, var(--meok-success), #047857);
 }
 
 .professional-icon--warning {
-  background: linear-gradient(135deg, var(--csga-warning), #c2410c);
+  background: linear-gradient(135deg, var(--meok-warning), #c2410c);
 }
 
 .professional-icon--danger {
-  background: linear-gradient(135deg, var(--csga-danger), #b91c1c);
+  background: linear-gradient(135deg, var(--meok-danger), #b91c1c);
 }
 
 .professional-icon--neutral {
-  background: linear-gradient(135deg, var(--csga-neutral), #4b5563);
+  background: linear-gradient(135deg, var(--meok-neutral), #4b5563);
 }
 
 /* Professional Typography System */
 .professional-title {
   font-family: var(--font-heading);
   font-weight: 700;
-  color: var(--csga-dark);
+  color: var(--meok-dark);
   line-height: 1.2;
   letter-spacing: -0.025em;
 }
@@ -159,7 +159,7 @@
 .professional-subtitle {
   font-family: var(--font-heading);
   font-weight: 600;
-  color: var(--csga-neutral);
+  color: var(--meok-neutral);
   line-height: 1.4;
 }
 
@@ -173,7 +173,7 @@
 .professional-caption {
   font-family: var(--font-body);
   font-weight: 500;
-  color: var(--csga-neutral);
+  color: var(--meok-neutral);
   font-size: 0.875rem;
   line-height: 1.5;
 }
@@ -184,7 +184,7 @@
   align-items: center;
   gap: var(--spacing-xs);
   padding: 14px 28px;
-  background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary));
+  background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary));
   color: white;
   text-decoration: none;
   font-family: var(--font-heading);
@@ -206,14 +206,14 @@
 
 .btn-professional--secondary {
   background: rgba(49, 130, 206, 0.1);
-  color: var(--csga-primary);
+  color: var(--meok-primary);
   border: 2px solid rgba(49, 130, 206, 0.2);
 }
 
 .btn-professional--secondary:hover {
   background: rgba(49, 130, 206, 0.15);
   border-color: rgba(49, 130, 206, 0.3);
-  color: var(--csga-secondary);
+  color: var(--meok-secondary);
 }
 
 /* Professional Card System */
@@ -240,14 +240,14 @@
 .card-professional__title {
   font-family: var(--font-heading);
   font-weight: 700;
-  color: var(--csga-dark);
+  color: var(--meok-dark);
   font-size: 1.5rem;
   margin-bottom: var(--spacing-sm);
 }
 
 .card-professional__subtitle {
   font-family: var(--font-body);
-  color: var(--csga-neutral);
+  color: var(--meok-neutral);
   font-size: 1rem;
   margin-bottom: var(--spacing-md);
 }
@@ -259,7 +259,7 @@
   gap: var(--spacing-xs);
   padding: 6px 12px;
   background: rgba(49, 130, 206, 0.1);
-  color: var(--csga-primary);
+  color: var(--meok-primary);
   font-family: var(--font-body);
   font-weight: 600;
   font-size: 0.875rem;
@@ -269,13 +269,13 @@
 
 .badge-professional--success {
   background: rgba(5, 150, 105, 0.1);
-  color: var(--csga-success);
+  color: var(--meok-success);
   border-color: rgba(5, 150, 105, 0.2);
 }
 
 .badge-professional--warning {
   background: rgba(217, 119, 6, 0.1);
-  color: var(--csga-warning);
+  color: var(--meok-warning);
   border-color: rgba(217, 119, 6, 0.2);
 }
 
@@ -404,24 +404,24 @@
 .professional-icon:focus,
 .btn-professional:focus,
 .card-professional:focus {
-  outline: 2px solid var(--csga-primary);
+  outline: 2px solid var(--meok-primary);
   outline-offset: 2px;
 }
 
 /* Professional Print Styles */
 @media print {
   .professional-icon {
-    background: var(--csga-dark) !important;
+    background: var(--meok-dark) !important;
   }
   
   .card-professional {
-    border: 2px solid var(--csga-dark);
+    border: 2px solid var(--meok-dark);
   }
   
   .btn-professional {
-    border: 2px solid var(--csga-dark);
+    border: 2px solid var(--meok-dark);
     background: transparent !important;
-    color: var(--csga-dark) !important;
+    color: var(--meok-dark) !important;
   }
 }
 
@@ -465,7 +465,7 @@
 .cobol-feature-icon {
   width: 80px !important;
   height: 80px !important;
-  background: linear-gradient(135deg, var(--csga-primary), var(--csga-secondary)) !important;
+  background: linear-gradient(135deg, var(--meok-primary), var(--meok-secondary)) !important;
   border-radius: 16px !important;
   display: flex !important;
   align-items: center !important;

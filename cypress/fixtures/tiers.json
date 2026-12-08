@@ -16,7 +16,7 @@
       "annualPrice": 758,
       "credits": 2500,
       "mcpCount": 10,
-      "email": "starter@csga.org"
+      "email": "nicholas@csoai.org"
     },
     {
       "key": "professional",
@@ -25,7 +25,7 @@
       "annualPrice": 1910,
       "credits": 10000,
       "mcpCount": 25,
-      "email": "pro@csga.org"
+      "email": "nicholas@csoai.org"
     },
     {
       "key": "enterprise_sector",
@@ -34,7 +34,7 @@
       "annualPrice": 4790,
       "credits": 50000,
       "mcpCount": 35,
-      "email": "enterprise@csga.org"
+      "email": "nicholas@csoai.org"
     },
     {
       "key": "enterprise_full",
@@ -43,7 +43,7 @@
       "annualPrice": 14390,
       "credits": 250000,
       "mcpCount": 67,
-      "email": "enterprise@csga.org"
+      "email": "nicholas@csoai.org"
     },
     {
       "key": "enterprise_custom",
@@ -52,7 +52,7 @@
       "annualPrice": 23990,
       "credits": -1,
       "mcpCount": 67,
-      "email": "enterprise@csga.org"
+      "email": "nicholas@csoai.org"
     }
   ],
   "mcpClassification": {

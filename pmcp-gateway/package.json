@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/pmcp-gateway",
+  "name": "@meok-labs/pmcp-gateway",
   "version": "1.0.0",
   "description": "MCP Protocol Gateway for routing, load balancing, and managing multiple MCP server connections.",
   "main": "dist/index.js",

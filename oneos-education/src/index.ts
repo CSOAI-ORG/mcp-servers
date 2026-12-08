@@ -4,8 +4,8 @@
  * oneos-education-mcp
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * LEGAL NOTICE: This software is provided for informational and advisory
  * purposes only. It does not constitute legal, regulatory, or professional
@@ -85,7 +85,7 @@ const resources: Array<{ uri: string; name: string; description: string; mimeTyp
 const tools: Array<{ name: string; description: string; inputSchema: Record<string, unknown> }> = [
   {
     name: 'oneos_course_search',
-    description: 'Search for courses across all OneOS ecosystem entities (BMCC Cyber, DHL/Lawrie Group, CSGA Global, CSOAI, Terranova, OrbitQ, AIdome). Find courses by topic, skill level, sector, or certification goal.',
+    description: 'Search for courses across all OneOS ecosystem entities (BMCC Cyber, DHL/Lawrie Group, MEOK AI Labs, CSOAI, Terranova, OrbitQ, AIdome). Find courses by topic, skill level, sector, or certification goal.',
     inputSchema: {
       type: 'object',
       properties: {

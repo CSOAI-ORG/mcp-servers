@@ -2,7 +2,7 @@
   "name": "@meok-global/threat-intelligence",
   "version": "1.0.0",
   "description": "CSOAI Threat Intelligence — Real-time threat feeds, IOC enrichment, MITRE ATT&CK mapping",
-  "author": "MEOK AI Labs — Cyber Security Global Alliance",
+  "author": "MEOK AI Labs — MEOK AI Labs",
   "license": "CC0-1.0",
   "repository": {
     "type": "git",

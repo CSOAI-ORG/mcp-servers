@@ -1,4 +1,4 @@
-# @csgaglobal/docker-compose
+# @meok-labs/docker-compose
 
 Docker Compose environment management with service orchestration, health monitoring, and configuration validation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/docker-compose
+npm install @meok-labs/docker-compose
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/docker-compose";
+import { createServer } from "@meok-labs/docker-compose";
 
 const server = createServer({
   // Configuration options

@@ -1,4 +1,4 @@
-# @csgaglobal/linear-issues
+# @meok-labs/linear-issues
 
 Linear issue tracker integration for project management, sprint planning, and development workflow automation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/linear-issues
+npm install @meok-labs/linear-issues
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/linear-issues";
+import { createServer } from "@meok-labs/linear-issues";
 
 const server = createServer({
   // Configuration options

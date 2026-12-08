@@ -28,7 +28,7 @@ export enum CertificationType {
 export enum Entity {
   BMCC_CYBER = 'BMCC Cyber',
   DHL_LAWRIE = 'DHL/Lawrie Group',
-  CSGA_GLOBAL = 'CSGA Global',
+  meok-labs = 'MEOK AI Labs',
   CSOAI = 'CSOAI',
   TERRANOVA = 'Terranova Group',
   ORBITQ = 'OrbitQ',

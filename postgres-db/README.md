@@ -1,4 +1,4 @@
-# @csgaglobal/postgres-db
+# @meok-labs/postgres-db
 
 PostgreSQL database management with query execution, schema management, performance monitoring, and backup operations.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/postgres-db
+npm install @meok-labs/postgres-db
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/postgres-db";
+import { createServer } from "@meok-labs/postgres-db";
 
 const server = createServer({
   // Configuration options

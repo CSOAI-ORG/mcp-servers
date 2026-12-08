@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/playwright-browser",
+  "name": "@meok-labs/playwright-browser",
   "version": "1.0.0",
   "description": "Browser automation with Playwright for web testing, scraping, screenshot capture, and end-to-end workflow automation.",
   "main": "dist/index.js",

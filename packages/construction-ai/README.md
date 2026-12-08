@@ -1,6 +1,6 @@
 # Construction Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in construction. Covers BIM, safety monitoring, autonomous equipment, structural analysis, and project management AI.
 

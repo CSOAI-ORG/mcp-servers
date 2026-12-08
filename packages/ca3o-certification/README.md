@@ -1,6 +1,6 @@
 # Ca3o Certification MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 CA3O — Certified AI Assurance & Accountability Organization. The CMMC for AI governance. Real-time AI system certification, continuous compliance monitoring, audit-ready evidence generation, and COBOL legacy bridge for enterprise mainframe shops.
 

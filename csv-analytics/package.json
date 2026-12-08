@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/csv-analytics",
+  "name": "@meok-labs/csv-analytics",
   "version": "1.0.0",
   "description": "CSV data analysis with statistical computing, pattern detection, data transformation, and visualization generation.",
   "main": "dist/index.js",

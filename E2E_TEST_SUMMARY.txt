@@ -45,8 +45,8 @@ Test Coverage:
    - Resources: 3 (methodology, tiers, pricing)
    - Pattern: Server class with request handlers
 
-3. csga-standards                             ✓ PASS
-   - Name: csga-standards-mcp v1.0.0
+3. gspc-standards                             ✓ PASS
+   - Name: gspc-standards-mcp v1.0.0
    - Main: dist/index.js
    - Tools: 6 (via setRequestHandler pattern)
    - Resources: Implicit resource handling
@@ -109,7 +109,7 @@ Pattern A: McpServer Class (1 server)
   └─ Benefits: Type-safe, cleaner API
 
 Pattern B: Base Server + Request Handlers (10 servers)
-  ├─ casa-certification, csga-standards, proofof-ai, oneos-education,
+  ├─ casa-certification, gspc-standards, proofof-ai, oneos-education,
   │  quantranet-pqc, terranova-defence, bmcc-cyber, thn-global,
   │  digital-human-library, ai-economy-infrastructure
   ├─ Uses: Server class from @modelcontextprotocol/sdk

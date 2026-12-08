@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/incident-response",
+  name: "@meok-labs/incident-response",
   version: "1.0.0",
   description: "Security incident response automation with triage, investigation, containment, and post-incident analysis workflows."
 });
@@ -102,7 +102,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/incident-response MCP server running on stdio");
+  console.error("@meok-labs/incident-response MCP server running on stdio");
 }
 
 main().catch((error) => {

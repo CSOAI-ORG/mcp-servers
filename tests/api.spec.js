@@ -190,7 +190,7 @@ test.describe('API Endpoints', () => {
             object: {
               id: 'cs_pw_test',
               customer: 'cus_playwright',
-              customer_email: 'pw@csga.org',
+              customer_email: 'nicholas@csoai.org',
               mode: 'subscription',
               subscription: 'sub_pw_test',
               metadata: { tier: 'professional' },

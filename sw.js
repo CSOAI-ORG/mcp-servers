@@ -11,7 +11,7 @@ const CRITICAL_RESOURCES = [
   '/css/mobile-advanced.css',
   '/js/advanced-enhancements.js',
   '/js/constitutional-ai-enhancements.js',
-  '/assets/meok-logo-white.svg'
+  '/favicon.svg'
 ];
 
 // Cache strategies for different types of resources
@@ -109,7 +109,7 @@ self.addEventListener('fetch', event => {
 // Cache strategies implementation
 function getCacheStrategy(pathname) {
   for (const [strategy, patterns] of Object.entries(CACHE_STRATEGIES)) {
-    if (patterns.some(pattern => pathname.startsWith(pattern))) {
+    if (patterns.some(pattern => pattern === '/' ? pathname === '/' : pathname.startsWith(pattern))) {
       return strategy;
     }
   }

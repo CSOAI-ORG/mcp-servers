@@ -10,7 +10,9 @@
     "test:playwright:ui": "playwright test --ui",
     "test": "npm run test:cypress && npm run test:playwright",
     "serve": "python3 -m http.server 3000",
-    "polish": "node -e \"console.log('🎯 MEOK AI Professional Polish - Deployed')\""
+    "polish": "node -e \"console.log('\ud83c\udfaf MEOK AI Professional Polish - Deployed')\"",
+    "build": "node -e \"const fs=require('fs'),cp=require('child_process');let n=0;for(const r of ['.','packages']){if(!fs.existsSync(r))continue;for(const d of fs.readdirSync(r)){const f=r+'/'+d+'/dist/index.js';if(fs.existsSync(f)){cp.execFileSync(process.execPath,['--check',f]);n++;}}}for(const f of ['js/pricing-config.js','js/meok-stripe-checkout.js','js/partners-data.js','playwright.config.js']){if(fs.existsSync(f))cp.execFileSync(process.execPath,['--check',f]);}console.log('Verified syntax of '+n+' MCP dist bundles and frontend scripts');\"",
+    "test:ci": "npm run build"
   },
   "devDependencies": {
     "@playwright/test": "^1.59.1",

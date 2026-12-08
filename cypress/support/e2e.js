@@ -36,10 +36,10 @@ Cypress.Commands.add('assertNoConsoleErrors', () => {
 });
 
 /**
- * Wait for MEOK AI_PRICING to be loaded
+ * Wait for MEOK_AI_PRICING to be loaded
  */
 Cypress.Commands.add('waitForPricingConfig', () => {
-  cy.window().its('MEOK AI_PRICING').should('exist');
+  cy.window().its('MEOK_AI_PRICING').should('exist');
 });
 
 /**

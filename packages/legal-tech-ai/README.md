@@ -1,6 +1,6 @@
 # Legal Tech Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in legal services. Covers contract analysis, e-discovery, legal research, predictive case outcomes, and unauthorized practice of law.
 

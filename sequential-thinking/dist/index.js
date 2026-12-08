@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/sequential-thinking",
+  name: "@meok-labs/sequential-thinking",
   version: "1.0.0",
   description: "Structured sequential thinking and reasoning framework for complex problem decomposition and multi-step analysis."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/sequential-thinking MCP server running on stdio");
+  console.error("@meok-labs/sequential-thinking MCP server running on stdio");
 }
 
 main().catch((error) => {

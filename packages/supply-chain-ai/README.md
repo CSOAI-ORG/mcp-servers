@@ -1,6 +1,6 @@
 # Supply Chain Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in supply chain and logistics. Covers demand forecasting, autonomous warehousing, route optimization, trade compliance, and forced labor screening.
 

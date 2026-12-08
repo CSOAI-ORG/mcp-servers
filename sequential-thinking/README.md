@@ -1,4 +1,4 @@
-# @csgaglobal/sequential-thinking
+# @meok-labs/sequential-thinking
 
 Structured sequential thinking and reasoning framework for complex problem decomposition and multi-step analysis.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/sequential-thinking
+npm install @meok-labs/sequential-thinking
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/sequential-thinking";
+import { createServer } from "@meok-labs/sequential-thinking";
 
 const server = createServer({
   // Configuration options

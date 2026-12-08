@@ -1,6 +1,6 @@
 /**
  * dashboard.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -43,7 +43,7 @@ function generateDashboardMetrics(
   const crossEcosystemUsage: Record<string, number> = {
     "csoai-governance": Math.floor(Math.random() * 100) + 50,
     "casa-certification": Math.floor(Math.random() * 80) + 30,
-    "csga-cybersecurity": Math.floor(Math.random() * 90) + 40,
+    "meok-cybersecurity": Math.floor(Math.random() * 90) + 40,
     "quantra-quantum": Math.floor(Math.random() * 60) + 20,
     "proofof-verification": Math.floor(Math.random() * 70) + 25,
     "bmcc-cyber": Math.floor(Math.random() * 85) + 35,
@@ -101,7 +101,7 @@ function calculateComplianceScore(usage: Record<string, number>): number {
   const weights: Record<string, number> = {
     "csoai-governance": 0.25,
     "casa-certification": 0.2,
-    "csga-cybersecurity": 0.15,
+    "meok-cybersecurity": 0.15,
     "quantra-quantum": 0.1,
     "proofof-verification": 0.1,
     "bmcc-cyber": 0.1,
@@ -179,7 +179,7 @@ function generateRecommendedActions(
   // Security-based actions
   if (securityStatus === "critical") {
     actions.push({
-      action: "Conduct urgent cybersecurity assessment with CSGA",
+      action: "Conduct urgent cybersecurity assessment with MEOK",
       priority: "critical",
       estimated_effort_hours: 30,
     });

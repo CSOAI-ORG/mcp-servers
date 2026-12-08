@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/time-zones",
+  name: "@meok-labs/time-zones",
   version: "1.0.0",
   description: "Time zone management with conversion, scheduling across zones, and meeting time optimization."
 });
@@ -66,7 +66,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/time-zones MCP server running on stdio");
+  console.error("@meok-labs/time-zones MCP server running on stdio");
 }
 
 main().catch((error) => {

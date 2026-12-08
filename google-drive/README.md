@@ -1,4 +1,4 @@
-# @csgaglobal/google-drive
+# @meok-labs/google-drive
 
 Google Drive integration for file management, search, sharing, and collaborative document workflows.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/google-drive
+npm install @meok-labs/google-drive
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/google-drive";
+import { createServer } from "@meok-labs/google-drive";
 
 const server = createServer({
   // Configuration options

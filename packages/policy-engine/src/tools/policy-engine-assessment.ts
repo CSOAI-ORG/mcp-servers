@@ -8,12 +8,12 @@ export async function handlepolicyengineAssessment({ target, context, scope, fra
     timestamp,
     target,
     scope: scope || "full",
-    framework: framework || "CSGA-default",
+    framework: framework || "MEOK-default",
     findings: [
-      { id: "FIND-001", severity: "medium", title: "Assessment placeholder", description: "Full Policy Engine assessment engine requires enterprise API key. Contact sales@csga-global.org for access.", recommendation: "Configure API credentials for live assessment" }
+      { id: "FIND-001", severity: "medium", title: "Assessment placeholder", description: "Full Policy Engine assessment engine requires enterprise API key. Contact nicholas@csoai.org for access.", recommendation: "Configure API credentials for live assessment" }
     ],
     summary: { total_findings: 1, critical: 0, high: 0, medium: 1, low: 0, informational: 0 },
-    compliance_note: "This is a demonstration assessment. Production results require valid CSGA enterprise credentials."
+    compliance_note: "This is a demonstration assessment. Production results require valid MEOK enterprise credentials."
   };
   return { content: [{ type: "text" as const, text: JSON.stringify(results, null, 2) }] };
 }

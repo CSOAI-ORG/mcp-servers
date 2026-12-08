@@ -1,13 +1,13 @@
 # Ai Governance MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 ISO 42001 compliance automation for AI systems with policy enforcement, audit trails, and risk management.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/ai-governance
+npx @smithery/cli install @meok-labs/ai-governance
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "ai-governance": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/ai-governance"]
+      "args": ["-y", "@meok-labs/ai-governance"]
     }
   }
 }

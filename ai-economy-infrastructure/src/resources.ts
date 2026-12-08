@@ -39,14 +39,14 @@ export function buildEcosystemMap(): EcosystemMap {
       frequency: "daily",
     },
     {
-      source: "csga-cybersecurity",
+      source: "meok-cybersecurity",
       target: "csoai-governance",
       data_type: "security_assessments",
       frequency: "weekly",
     },
     {
       source: "quantra-quantum",
-      target: "csga-cybersecurity",
+      target: "meok-cybersecurity",
       data_type: "pqc_readiness_scores",
       frequency: "monthly",
     },
@@ -132,7 +132,7 @@ export function buildTrustFramework(): TrustFramework {
         subcriteria: [
           "OneOS MOOC course completion",
           "K.A.T.A. belt progression",
-          "CASA certification status",
+          "GSPC readiness assessment (measurement, not certification) status",
           "Continuous learning engagement",
         ],
       },
@@ -239,7 +239,7 @@ export function buildDataSchema(): DataSchema {
             name: "certification_type",
             type: "string",
             required: true,
-            description: "Type of certification (CASA, CSGA, K.A.T.A., etc.)",
+            description: "Type of certification (CASA, MEOK, K.A.T.A., etc.)",
           },
           {
             name: "tier_or_level",

@@ -1,5 +1,5 @@
 // MEOK AI Labs Partners Data - Complete Partner Directory
-const MEOK AI_PARTNERS = {
+const MEOK_AI_PARTNERS = {
   
   // Academic & Research Partners
   academic: {
@@ -87,13 +87,7 @@ const MEOK AI_PARTNERS = {
   
   // Leadership & Governance
   leadership: {
-    jamesCastle: {
-      name: 'Nicholas Templeman',
-      role: 'Global Chairperson MEOK AI & CEO MEOK AI',
-      description: 'Global chairperson of MEOK AI and CEO of MEOK AI Defense Solutions, leading strategic governance and defense AI initiatives.',
-      expertise: ['Defense AI', 'Strategic Governance', 'Global Leadership'],
-      background: 'CMMC co-creator, defense contractor, strategic governance expert'
-    },
+    
     
     nicholasTempleman: {
       name: 'Nicholas Templeman',
@@ -107,8 +101,8 @@ const MEOK AI_PARTNERS = {
 
 // Export for use in website
 if (typeof module !== 'undefined') {
-  module.exports = MEOK AI_PARTNERS;
+  module.exports = MEOK_AI_PARTNERS;
 }
 
 // Global access
-window.MEOK AI_PARTNERS = MEOK AI_PARTNERS;
+window.MEOK_AI_PARTNERS = MEOK_AI_PARTNERS;

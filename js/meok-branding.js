@@ -1,7 +1,7 @@
 // 🎯 MEOK AI Labs Correct Branding & Logo Integration
 // Professional cybersecurity design matching meok-global.org and BMCC styles
 
-class MEOK AICorrectBranding {
+class MEOKAICorrectBranding {
   constructor() {
     this.brandColors = {
       primary: '#1a202c',        // Dark navy - cybersecurity professional
@@ -27,7 +27,7 @@ class MEOK AICorrectBranding {
     this.enhanceHeroSections();
     this.improveCOBOLSection();
     this.fixReadabilityIssues();
-    this.addMEOK AILogo();
+    this.addMEOKAILogo();
     this.enhanceNavigation();
     this.addCybersecurityElements();
   }
@@ -375,7 +375,7 @@ class MEOK AICorrectBranding {
         <div class="meok-hero-content">
           <div class="meok-hero-logo">
             <div class="meok-logo-container">
-              <h1>Cyber Security Global Alliance</h1>
+              <h1>MEOK AI Labs</h1>
             </div>
           </div>
           
@@ -667,7 +667,7 @@ class MEOK AICorrectBranding {
   }
 
   // 🏢 Add MEOK AI Logo Integration
-  addMEOK AILogo() {
+  addMEOKAILogo() {
     // Find logo containers
     const logoContainers = document.querySelectorAll(
       '.logo, .navbar-brand, [class*="logo"], [class*="brand"], .brand'
@@ -679,7 +679,7 @@ class MEOK AICorrectBranding {
         <div class="meok-logo-container">
           <span class="meok-brand-text">MEOK AI</span>
           <span style="color: var(--meok-text-secondary); font-size: 0.875rem; font-weight: 500;">
-            Cyber Security Global Alliance
+            MEOK AI Labs
           </span>
         </div>
       `;
@@ -692,7 +692,7 @@ class MEOK AICorrectBranding {
         <div class="meok-logo-container" style="margin-right: auto;">
           <span class="meok-brand-text">MEOK AI</span>
           <span style="color: var(--meok-text-secondary); font-size: 0.875rem; font-weight: 500;">
-            Cyber Security Global Alliance
+            MEOK AI Labs
           </span>
         </div>
       `;
@@ -772,13 +772,13 @@ class MEOK AICorrectBranding {
 
 // 🚀 Initialize MEOK AI Correct Branding
 document.addEventListener('DOMContentLoaded', () => {
-  new MEOK AICorrectBranding();
+  new MEOKAICorrectBranding();
 });
 
 // 🔄 Re-apply on dynamic content changes
 const observer = new MutationObserver(() => {
   setTimeout(() => {
-    new MEOK AICorrectBranding();
+    new MEOKAICorrectBranding();
   }, 100);
 });
 
@@ -788,7 +788,7 @@ observer.observe(document.body, {
 });
 
 // 📊 Add Professional Statistics Enhancement
-class MEOK AIStatsEnhancer {
+class MEOKAIStatsEnhancer {
   constructor() {
     this.enhanceStatistics();
   }
@@ -829,7 +829,7 @@ class MEOK AIStatsEnhancer {
 
 // Initialize stats enhancer
 document.addEventListener('DOMContentLoaded', () => {
-  new MEOK AIStatsEnhancer();
+  new MEOKAIStatsEnhancer();
 });
 
 console.log('✅ MEOK AI Correct Branding Applied - Professional cybersecurity theme with proper colors and logo integration');

@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/postgres-db",
+  name: "@meok-labs/postgres-db",
   version: "1.0.0",
   description: "PostgreSQL database management with query execution, schema management, performance monitoring, and backup operations."
 });
@@ -84,7 +84,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/postgres-db MCP server running on stdio");
+  console.error("@meok-labs/postgres-db MCP server running on stdio");
 }
 
 main().catch((error) => {

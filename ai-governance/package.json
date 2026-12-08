@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/ai-governance",
+  "name": "@meok-labs/ai-governance",
   "version": "1.0.0",
   "description": "ISO 42001 compliance automation for AI systems with policy enforcement, audit trails, and risk management.",
   "main": "dist/index.js",

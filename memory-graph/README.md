@@ -1,4 +1,4 @@
-# @csgaglobal/memory-graph
+# @meok-labs/memory-graph
 
 Knowledge graph memory system for persistent context, entity relationships, and intelligent information retrieval.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/memory-graph
+npm install @meok-labs/memory-graph
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/memory-graph";
+import { createServer } from "@meok-labs/memory-graph";
 
 const server = createServer({
   // Configuration options

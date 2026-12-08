@@ -1,4 +1,4 @@
-app = "csga-mcp"
+app = "meok-mcp"
 primary_region = "yyz"  # Toronto — Canada-first
 
 [build]

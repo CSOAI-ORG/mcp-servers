@@ -1,6 +1,6 @@
 # Gaming Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 CSOAI Gaming & Entertainment AI Governance — loot box compliance, matchmaking AI fairness, content moderation, generative AI in gaming, COPPA, FTC, EU DSA, ESRB, and gambling classification
 

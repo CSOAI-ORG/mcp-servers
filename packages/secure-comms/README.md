@@ -1,13 +1,13 @@
 # Secure Comms MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Secure communications toolkit with encrypted messaging, key management, and secure channel establishment.
 
 ## Installation
 
 ```bash
-npx @smithery/cli install @csgaglobal/secure-comms
+npx @smithery/cli install @meok-labs/secure-comms
 ```
 
 ## Configuration
@@ -19,7 +19,7 @@ Add to your MCP client config:
   "mcpServers": {
     "secure-comms": {
       "command": "npx",
-      "args": ["-y", "@csgaglobal/secure-comms"]
+      "args": ["-y", "@meok-labs/secure-comms"]
     }
   }
 }

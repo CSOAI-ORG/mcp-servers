@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/docker-compose",
+  "name": "@meok-labs/docker-compose",
   "version": "1.0.0",
   "description": "Docker Compose environment management with service orchestration, health monitoring, and configuration validation.",
   "main": "dist/index.js",

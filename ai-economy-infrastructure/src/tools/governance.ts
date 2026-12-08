@@ -1,6 +1,6 @@
 /**
  * governance.ts — Part of @csoai MCP Ecosystem
- * Copyright (c) 2026 CSGA Global. All rights reserved.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
  * License: CC0-1.0 | Build: 2026-02-26T05:59:00Z
  * LEGAL NOTICE: Advisory only. Not legal or compliance advice.
  */
@@ -14,7 +14,7 @@ import {
 } from "../types.js";
 
 /**
- * Unified AI governance assessment combining CSOAI governance + CASA certification
+ * Unified AI governance assessment combining CSOAI governance + GSPC readiness assessment (measurement, not certification)
  * Provides risk classification, applicable crosswalks, CASA tier, compliance gaps, and pathways
  */
 export async function handleAiGovernanceAssess(
@@ -243,7 +243,7 @@ function generateCertificationPathway(
   }
 
   // Add cross-cutting certifications
-  pathway.push("CSGA Cybersecurity Certification");
+  pathway.push("MEOK Cybersecurity Certification");
   pathway.push("PQC Readiness Assessment");
 
   return pathway;

@@ -30,7 +30,7 @@
     "url": "https://github.com/meok-global/mcp-servers.git",
     "directory": "packages/cobol-bridge"
   },
-  "author": "MEOK AI Labs — Cyber Security Global Alliance",
+  "author": "MEOK AI Labs — MEOK AI Labs",
   "keywords": [
     "mcp",
     "cobol",
@@ -45,7 +45,7 @@
     "governance-fullstack",
     "cobol-bridge"
   ],
-  "csga": {
+  "meok": {
     "tier": "premium",
     "product": "COBOL Bridge — Platinum AI Economy & Governance Full Stack",
     "signup": "https://meok-global.org/mcp/cobol-bridge"

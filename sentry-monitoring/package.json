@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/sentry-monitoring",
+  "name": "@meok-labs/sentry-monitoring",
   "version": "1.0.0",
   "description": "Sentry error monitoring integration for issue tracking, performance monitoring, and release management.",
   "main": "dist/index.js",

@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/csv-analytics",
+  name: "@meok-labs/csv-analytics",
   version: "1.0.0",
   description: "CSV data analysis with statistical computing, pattern detection, data transformation, and visualization generation."
 });
@@ -102,7 +102,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/csv-analytics MCP server running on stdio");
+  console.error("@meok-labs/csv-analytics MCP server running on stdio");
 }
 
 main().catch((error) => {

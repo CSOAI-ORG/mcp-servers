@@ -10,6 +10,6 @@
   <path d="M16 26 L23 33 L37 18" stroke="#0058A4" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12 42 L26 48 L40 42" stroke="#CC0000" stroke-width="2" fill="none" stroke-linecap="round"/>
   <!-- Text -->
-  <text x="56" y="28" font-family="Space Grotesk,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">CSGA</text>
+  <text x="56" y="28" font-family="Space Grotesk,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">MEOK</text>
   <text x="56" y="44" font-family="Inter,sans-serif" font-size="10" font-weight="500" fill="rgba(255,255,255,0.85)" letter-spacing="1.5">GLOBAL</text>
 </svg>

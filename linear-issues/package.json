@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/linear-issues",
+  "name": "@meok-labs/linear-issues",
   "version": "1.0.0",
   "description": "Linear issue tracker integration for project management, sprint planning, and development workflow automation.",
   "main": "dist/index.js",

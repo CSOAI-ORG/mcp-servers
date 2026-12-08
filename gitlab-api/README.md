@@ -1,4 +1,4 @@
-# @csgaglobal/gitlab-api
+# @meok-labs/gitlab-api
 
 GitLab API integration for project management, CI/CD pipelines, merge requests, and DevOps workflow automation.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/gitlab-api
+npm install @meok-labs/gitlab-api
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/gitlab-api";
+import { createServer } from "@meok-labs/gitlab-api";
 
 const server = createServer({
   // Configuration options

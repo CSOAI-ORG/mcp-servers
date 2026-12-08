@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/filesystem-ops",
+  "name": "@meok-labs/filesystem-ops",
   "version": "1.0.0",
   "description": "File system operations with directory management, file search, bulk operations, and integrity verification.",
   "main": "dist/index.js",

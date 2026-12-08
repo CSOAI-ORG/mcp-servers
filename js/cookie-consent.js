@@ -1,3 +1,4 @@
+if (!window.__meokCookieConsentLoaded) { window.__meokCookieConsentLoaded = true;
 /**
  * MEOK AI Labs — GDPR Cookie Consent Banner
  * GDPR, CCPA, UK Cookie Law compliant
@@ -217,3 +218,5 @@ class CookieConsent {
 document.addEventListener('DOMContentLoaded', () => {
   window.cookieConsent = new CookieConsent();
 });
+
+}

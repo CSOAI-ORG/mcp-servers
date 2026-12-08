@@ -1,6 +1,6 @@
 # Smart Cities Ai MCP Server
 
-> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — Cyber Security Global Alliance
+> Part of the [MEOK AI Labs MCP Platform](https://meok-global.vercel.app/) — MEOK AI Labs
 
 Assess compliance for AI in smart city infrastructure. Covers traffic management, surveillance, public services, digital twins, environmental monitoring, and citizen privacy.
 

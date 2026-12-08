@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "@csgaglobal/context7-docs",
+  name: "@meok-labs/context7-docs",
   version: "1.0.0",
   description: "Context-aware documentation search and retrieval with semantic understanding and cross-reference capabilities."
 });
@@ -66,7 +66,7 @@ const server = new McpServer({
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("@csgaglobal/context7-docs MCP server running on stdio");
+  console.error("@meok-labs/context7-docs MCP server running on stdio");
 }
 
 main().catch((error) => {

@@ -1,4 +1,4 @@
-# @csgaglobal/fetch-http
+# @meok-labs/fetch-http
 
 HTTP request management with API testing, response analysis, and automated endpoint monitoring.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/fetch-http
+npm install @meok-labs/fetch-http
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/fetch-http";
+import { createServer } from "@meok-labs/fetch-http";
 
 const server = createServer({
   // Configuration options

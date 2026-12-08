@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/brave-search",
+  "name": "@meok-labs/brave-search",
   "version": "1.0.0",
   "description": "Privacy-focused web search with Brave Search API integration for real-time information retrieval and analysis.",
   "main": "dist/index.js",

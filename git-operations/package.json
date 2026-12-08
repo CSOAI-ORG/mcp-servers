@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/git-operations",
+  "name": "@meok-labs/git-operations",
   "version": "1.0.0",
   "description": "Git repository management with branch operations, commit analysis, merge conflict resolution, and workflow automation.",
   "main": "dist/index.js",

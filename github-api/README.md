@@ -1,4 +1,4 @@
-# @csgaglobal/github-api
+# @meok-labs/github-api
 
 GitHub API integration for repository management, issue tracking, PR workflows, and CI/CD pipeline monitoring.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/github-api
+npm install @meok-labs/github-api
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/github-api";
+import { createServer } from "@meok-labs/github-api";
 
 const server = createServer({
   // Configuration options

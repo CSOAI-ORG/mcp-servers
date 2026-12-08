@@ -3,8 +3,8 @@
  * casa-certification-mcp
  * ═══════════════════════════════════════════════════════════════════════════════
  *
- * Copyright (c) 2026 CSGA Global. All rights reserved.
- * Part of the CSGA Global MCP Ecosystem.
+ * Copyright (c) 2026 MEOK AI Labs. All rights reserved.
+ * Part of the MEOK AI Labs MCP Ecosystem.
  *
  * LEGAL NOTICE: This software is provided for informational and advisory
  * purposes only. It does not constitute legal, regulatory, or professional
@@ -98,7 +98,7 @@ const tools = [
   {
     name: "casa_full_assessment",
     description:
-      "Comprehensive 4-tier CASA certification assessment. Evaluates AI systems across governance, data, model, deployment, and monitoring domains. Provides tier recommendation, compliance score, identified gaps, remediation steps, timeline, and cost estimates.",
+      "Comprehensive 4-tier GSPC readiness assessment (measurement, not certification) assessment. Evaluates AI systems across governance, data, model, deployment, and monitoring domains. Provides tier recommendation, compliance score, identified gaps, remediation steps, timeline, and cost estimates.",
     inputSchema: {
       type: "object" as const,
       properties: {
@@ -404,7 +404,7 @@ try {
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("CASA Certification MCP Server running on stdio");
+  console.error("GSPC readiness assessment (measurement, not certification) MCP Server running on stdio");
 }
 
 main().catch(console.error);

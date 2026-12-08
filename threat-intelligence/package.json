@@ -1,5 +1,5 @@
 {
-  "name": "@csgaglobal/threat-intelligence",
+  "name": "@meok-labs/threat-intelligence",
   "version": "1.0.0",
   "description": "Threat intelligence platform for IOC management, threat feed aggregation, and cyber threat analysis.",
   "main": "dist/index.js",

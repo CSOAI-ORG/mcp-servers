@@ -44,7 +44,7 @@ RESOURCES (3):
 
 1. BMCC Cyber              - 4 courses (Cybersecurity, Threat Detection, Network, Penetration)
 2. DHL/Lawrie Group        - 5 courses (Supply Chain, Trade, Marketing, CX, Service Design)
-3. CSGA Global             - 4 courses (AI/ML, Data Science, Data Engineering, Product Mgmt)
+3. MEOK AI Labs             - 4 courses (AI/ML, Data Science, Data Engineering, Product Mgmt)
 4. CSOAI                   - 3 courses (Blockchain, Leadership, FinTech)
 5. Terranova Group         - 4 courses (Cloud, DevOps, API Design, Sustainability)
 6. OrbitQ                  - 2 courses (Quantum, Hybrid Systems)
@@ -129,7 +129,7 @@ Avg Course Duration:   22.5 hours
 Avg Course Price:      $449
 
 Top Skills:   ai, machine-learning, cloud, cybersecurity, data-science
-Top Entities: AIdome, CSGA Global, Terranova Group, BMCC Cyber
+Top Entities: AIdome, MEOK AI Labs, Terranova Group, BMCC Cyber
 
 ================================================================================
                          DOCUMENTATION

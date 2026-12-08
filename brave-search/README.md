@@ -1,4 +1,4 @@
-# @csgaglobal/brave-search
+# @meok-labs/brave-search
 
 Privacy-focused web search with Brave Search API integration for real-time information retrieval and analysis.
 
@@ -18,13 +18,13 @@ Part of the [MEOK AI Labs MCP Server Platform](https://meok-global.org/) — a c
 ## Installation
 
 ```bash
-npm install @csgaglobal/brave-search
+npm install @meok-labs/brave-search
 ```
 
 ## Quick Start
 
 ```typescript
-import { createServer } from "@csgaglobal/brave-search";
+import { createServer } from "@meok-labs/brave-search";
 
 const server = createServer({
   // Configuration options
