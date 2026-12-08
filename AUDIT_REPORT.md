@@ -153,8 +153,8 @@ agriculture-ai, autonomous-vehicles-ai, biometrics-ai, ca3o-certification, cobol
 
 ### Pages Verified
 - **Home** (`index.html`) — Hero, stats, mega menus, CTAs
-- **Pricing** (`pricing.html`) — 6 membership tiers, MEOK AI_PRICING config
-- **Dashboard** (`dashboard.html`) — MEOK AI_PRICING loaded
+- **Pricing** (`pricing.html`) — 6 membership tiers, MEOK_AI_PRICING config
+- **Dashboard** (`dashboard.html`) — MEOK_AI_PRICING loaded
 - **Programs** (`programs.html`) — Course listings
 - **Courses** (`courses.html`) — Individual course pages
 - **FAQ** (`faq.html`) — Accordion FAQ
@@ -174,13 +174,13 @@ agriculture-ai, autonomous-vehicles-ai, biometrics-ai, ca3o-certification, cobol
 - Footer rendering & link validation
 - Mobile responsive (375x812 viewport)
 - Hamburger menu toggle
-- MEOK AI_PRICING global config (6 tiers, 70 MCPs)
+- MEOK_AI_PRICING global config (6 tiers, 70 MCPs)
 
 ---
 
 ## 4. Pricing Configuration Verified
 
-The `MEOK AI_PRICING` global object verified on pricing.html and dashboard.html:
+The `MEOK_AI_PRICING` global object verified on pricing.html and dashboard.html:
 - **6 membership tiers** including: community, starter, professional (+ 3 more)
 - **70 MCPs** in catalog (was incorrectly 47 in some references)
 - **MCP classification** system present

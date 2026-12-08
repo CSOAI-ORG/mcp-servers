@@ -57,13 +57,13 @@ test.describe('Navigation & Site Structure', () => {
 
   test('pricing-config.js loads on pricing page', async ({ page }) => {
     await page.goto('/pricing.html');
-    const hasConfig = await page.evaluate(() => typeof window.MEOK AI_PRICING !== 'undefined');
+    const hasConfig = await page.evaluate(() => typeof window.MEOK_AI_PRICING !== 'undefined');
     expect(hasConfig).toBe(true);
   });
 
   test('pricing-config.js loads on dashboard', async ({ page }) => {
     await page.goto('/dashboard.html');
-    const hasConfig = await page.evaluate(() => typeof window.MEOK AI_PRICING !== 'undefined');
+    const hasConfig = await page.evaluate(() => typeof window.MEOK_AI_PRICING !== 'undefined');
     expect(hasConfig).toBe(true);
   });
 });

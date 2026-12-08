@@ -1,5 +1,5 @@
 // MEOK AI Labs Partners Data - Complete Partner Directory
-const MEOK AI_PARTNERS = {
+const MEOK_AI_PARTNERS = {
   
   // Academic & Research Partners
   academic: {
@@ -107,8 +107,8 @@ const MEOK AI_PARTNERS = {
 
 // Export for use in website
 if (typeof module !== 'undefined') {
-  module.exports = MEOK AI_PARTNERS;
+  module.exports = MEOK_AI_PARTNERS;
 }
 
 // Global access
-window.MEOK AI_PARTNERS = MEOK AI_PARTNERS;
+window.MEOK_AI_PARTNERS = MEOK_AI_PARTNERS;

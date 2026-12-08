@@ -18,7 +18,7 @@
 // All prices in GBP. Links go directly to Stripe hosted checkout.
 // ============================================================
 
-const MEOK AI_CHECKOUT_LINKS = {
+const MEOK_AI_CHECKOUT_LINKS = {
 
   // ── MEMBERSHIP TIERS ──────────────────────────────────────
   community: null, // Free tier — no payment needed
@@ -64,7 +64,7 @@ const MEOK AI_CHECKOUT_LINKS = {
 // ============================================================
 
 function handleCheckout(productKey) {
-  const link = MEOK AI_CHECKOUT_LINKS[productKey];
+  const link = MEOK_AI_CHECKOUT_LINKS[productKey];
 
   // Free tier → scroll to sign-up or redirect to registration
   if (productKey === 'community') {
@@ -87,8 +87,8 @@ function initiateStripeCheckout(productKey) {
   handleCheckout(productKey);
 }
 
-// Also override csga_checkout if it exists
-function csga_checkout(productKey) {
+// Also override meok_checkout if it exists
+function meok_checkout(productKey) {
   handleCheckout(productKey);
 }
 

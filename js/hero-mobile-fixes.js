@@ -1,7 +1,7 @@
 // 🛡️ MEOK AI Hero Slider & Mobile Navigation Fixes
 // Fix hero text visibility, branding, and mobile menu navigation
 
-class MEOK AIHeroMobileFixes {
+class MEOKAIHeroMobileFixes {
   constructor() {
     this.init();
   }
@@ -9,7 +9,7 @@ class MEOK AIHeroMobileFixes {
   init() {
     this.fixHeroSliders();
     this.enhanceMobileNavigation();
-    this.addMEOK AIBranding();
+    this.addMEOKAIBranding();
     this.improveTextVisibility();
     this.addAccessibilityFeatures();
   }
@@ -46,7 +46,7 @@ class MEOK AIHeroMobileFixes {
     this.addSliderNavigation(slider);
 
     // Add MEOK AI badges
-    this.addMEOK AIBadges(slider);
+    this.addMEOKAIBadges(slider);
   }
 
   enhanceSlide(slide, index) {
@@ -265,7 +265,7 @@ class MEOK AIHeroMobileFixes {
     });
   }
 
-  addMEOK AIBadges(slider) {
+  addMEOKAIBadges(slider) {
     if (!slider.querySelector('.meok-hero-badges')) {
       const badges = document.createElement('div');
       badges.className = 'meok-hero-badges';
@@ -639,7 +639,7 @@ class MEOK AIHeroMobileFixes {
   }
 
   // 🎨 Add MEOK AI Branding
-  addMEOK AIBranding() {
+  addMEOKAIBranding() {
     // Add MEOK AI branding to navigation if not present
     const nav = document.querySelector('nav, .navbar, header');
     if (nav && !nav.querySelector('.meok-nav-brand')) {
@@ -744,13 +744,13 @@ class MEOK AIHeroMobileFixes {
 
 // 🚀 Initialize MEOK AI Hero & Mobile Fixes
 document.addEventListener('DOMContentLoaded', () => {
-  new MEOK AIHeroMobileFixes();
+  new MEOKAIHeroMobileFixes();
 });
 
 // Handle dynamic content
 const observer = new MutationObserver(() => {
   setTimeout(() => {
-    new MEOK AIHeroMobileFixes();
+    new MEOKAIHeroMobileFixes();
   }, 100);
 });
 

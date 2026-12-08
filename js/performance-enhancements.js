@@ -84,7 +84,7 @@ function initAdvancedCaching() {
     }
   };
   
-  window.MEOK AICache = cachedData;
+  window.MEOKAICache = cachedData;
 }
 
 function initImageOptimizations() {
@@ -247,7 +247,7 @@ function monitorPerformance() {
 monitorPerformance();
 
 // Export for debugging
-window.MEOK AIPerformance = {
-  cache: window.MEOK AICache,
+window.MEOKAIPerformance = {
+  cache: window.MEOKAICache,
   version: '1.0.0'
 };

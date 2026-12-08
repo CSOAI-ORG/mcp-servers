@@ -124,7 +124,7 @@ describe('Payment Flows', () => {
     it('pricing config has Stripe endpoints configured', () => {
       cy.visit('/pricing.html');
       cy.window().then((win) => {
-        const config = win.MEOK AI_PRICING.stripe;
+        const config = win.MEOK_AI_PRICING.stripe;
         expect(config).to.have.property('endpoints');
         expect(config.endpoints).to.have.property('checkout');
         expect(config.endpoints).to.have.property('portal');
@@ -136,7 +136,7 @@ describe('Payment Flows', () => {
     it('all membership tiers have Stripe product/price IDs', () => {
       cy.visit('/pricing.html');
       cy.window().then((win) => {
-        const memberships = win.MEOK AI_PRICING.memberships;
+        const memberships = win.MEOK_AI_PRICING.memberships;
         Object.entries(memberships).forEach(([key, tier]) => {
           if (key !== 'community') {
             expect(tier, `Tier ${key}`).to.have.property('stripeProd');
@@ -150,7 +150,7 @@ describe('Payment Flows', () => {
     it('MCP classification has Stripe price IDs', () => {
       cy.visit('/pricing.html');
       cy.window().then((win) => {
-        const classes = win.MEOK AI_PRICING.mcpClassification;
+        const classes = win.MEOK_AI_PRICING.mcpClassification;
         ['lvp', 'mvp', 'hvp'].forEach((cls) => {
           expect(classes[cls], `Class ${cls}`).to.have.property('stripePriceMonthly');
           expect(classes[cls], `Class ${cls}`).to.have.property('stripePriceAnnual');
@@ -161,7 +161,7 @@ describe('Payment Flows', () => {
     it('credit packs have Stripe price IDs', () => {
       cy.visit('/pricing.html');
       cy.window().then((win) => {
-        const packs = win.MEOK AI_PRICING.creditPacks;
+        const packs = win.MEOK_AI_PRICING.creditPacks;
         Object.entries(packs).forEach(([key, pack]) => {
           expect(pack, `Pack ${key}`).to.have.property('stripePrice');
         });
@@ -171,7 +171,7 @@ describe('Payment Flows', () => {
     it('success URL points to dashboard with session_id', () => {
       cy.visit('/pricing.html');
       cy.window().then((win) => {
-        const successUrl = win.MEOK AI_PRICING.stripe.successUrl;
+        const successUrl = win.MEOK_AI_PRICING.stripe.successUrl;
         expect(successUrl).to.contain('dashboard');
         expect(successUrl).to.contain('session_id');
       });

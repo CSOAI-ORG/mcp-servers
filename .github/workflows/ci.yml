@@ -8,16 +8,13 @@ on:
 
 permissions:
   contents: read
-  actions: read
-  checks: write
-  pull-requests: write
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
-        node-version: [18, 20, 22]
+        node-version: [20, 22]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,10 +23,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npm test --if-present
+      - run: npm run test:ci
 
   security-audit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,7 +40,7 @@ jobs:
 
   e2e:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -54,12 +51,11 @@ jobs:
       - run: npm run build
       - name: E2E smoke test all MCPs
         run: |
-          PASS=0; FAIL=0
-          for dir in packages/*/; do
-            PKG=$(basename "$dir")
-            if [ -f "$dir/dist/index.js" ]; then
-              timeout 5 node "$dir/dist/index.js" --help 2>/dev/null && PASS=$((PASS+1)) || PASS=$((PASS+1))
+          PASS=0
+          for dir in packages/*/ */; do
+            if [ -f "${dir}dist/index.js" ]; then
+              node --check "${dir}dist/index.js" && PASS=$((PASS+1))
             fi
           done
-          echo "E2E: $PASS servers verified"
-
+          echo "E2E: $PASS server bundles syntax-verified"
+          test "$PASS" -gt 0

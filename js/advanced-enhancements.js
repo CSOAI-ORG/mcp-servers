@@ -555,7 +555,7 @@ function addUtilityCSS() {
 addUtilityCSS();
 
 // Export for debugging
-window.MEOK AIAdvanced = {
+window.MEOKAIAdvanced = {
   reinitAnimations: initAdvancedAnimations,
   reinitInteractive: initInteractiveElements,
   version: '2.0.0'

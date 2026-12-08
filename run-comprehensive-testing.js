@@ -1,7 +1,7 @@
 // 🧪 Comprehensive Testing Automation
 // Run all tests and generate detailed report
 
-class MEOK AIComprehensiveTesting {
+class MEOKAIComprehensiveTesting {
     constructor() {
         this.testResults = {
             content: { passed: 0, failed: 0, issues: [] },
@@ -233,7 +233,7 @@ class MEOK AIComprehensiveTesting {
 // Auto-run comprehensive testing
 document.addEventListener('DOMContentLoaded', function() {
     setTimeout(async () => {
-        const tester = new MEOK AIComprehensiveTesting();
+        const tester = new MEOKAIComprehensiveTesting();
         window.csgaComprehensiveTester = tester;
         
         const report = await tester.runFullSuite();

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""
+/*
 MEOK AI Labs - Load Testing
 k6 load test script for API
-"""
+*/
 
 import http from "k6/http";
 import { check, sleep } from "k6";

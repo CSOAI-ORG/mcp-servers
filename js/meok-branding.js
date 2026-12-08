@@ -1,7 +1,7 @@
 // 🎯 MEOK AI Labs Correct Branding & Logo Integration
 // Professional cybersecurity design matching meok-global.org and BMCC styles
 
-class MEOK AICorrectBranding {
+class MEOKAICorrectBranding {
   constructor() {
     this.brandColors = {
       primary: '#1a202c',        // Dark navy - cybersecurity professional
@@ -27,7 +27,7 @@ class MEOK AICorrectBranding {
     this.enhanceHeroSections();
     this.improveCOBOLSection();
     this.fixReadabilityIssues();
-    this.addMEOK AILogo();
+    this.addMEOKAILogo();
     this.enhanceNavigation();
     this.addCybersecurityElements();
   }
@@ -667,7 +667,7 @@ class MEOK AICorrectBranding {
   }
 
   // 🏢 Add MEOK AI Logo Integration
-  addMEOK AILogo() {
+  addMEOKAILogo() {
     // Find logo containers
     const logoContainers = document.querySelectorAll(
       '.logo, .navbar-brand, [class*="logo"], [class*="brand"], .brand'
@@ -772,13 +772,13 @@ class MEOK AICorrectBranding {
 
 // 🚀 Initialize MEOK AI Correct Branding
 document.addEventListener('DOMContentLoaded', () => {
-  new MEOK AICorrectBranding();
+  new MEOKAICorrectBranding();
 });
 
 // 🔄 Re-apply on dynamic content changes
 const observer = new MutationObserver(() => {
   setTimeout(() => {
-    new MEOK AICorrectBranding();
+    new MEOKAICorrectBranding();
   }, 100);
 });
 
@@ -788,7 +788,7 @@ observer.observe(document.body, {
 });
 
 // 📊 Add Professional Statistics Enhancement
-class MEOK AIStatsEnhancer {
+class MEOKAIStatsEnhancer {
   constructor() {
     this.enhanceStatistics();
   }
@@ -829,7 +829,7 @@ class MEOK AIStatsEnhancer {
 
 // Initialize stats enhancer
 document.addEventListener('DOMContentLoaded', () => {
-  new MEOK AIStatsEnhancer();
+  new MEOKAIStatsEnhancer();
 });
 
 console.log('✅ MEOK AI Correct Branding Applied - Professional cybersecurity theme with proper colors and logo integration');

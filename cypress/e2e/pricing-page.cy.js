@@ -144,7 +144,7 @@ describe('Pricing Page', () => {
     });
 
     it('loads pricing-config.js', () => {
-      cy.window().its('MEOK AI_PRICING').should('have.property', 'memberships');
+      cy.window().its('MEOK_AI_PRICING').should('have.property', 'memberships');
     });
   });
 });
