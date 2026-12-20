@@ -76,12 +76,6 @@ When contributing a new MCP server:
 
 ### Server Classification
 
-| Classification | Monthly Price | Credits | Use Case |
-|---------------|--------------|---------|----------|
-| LVP (Low Value) | $9/mo | 1,000 | Utility tools, basic integrations |
-| MVP (Medium Value) | $29/mo | 5,000 | Domain-specific tools, analytics |
-| HVP (High Value) | $79/mo | 15,000 | Enterprise security, compliance, defence |
-
 ## Reporting Issues
 
 - **Bugs**: Use GitHub Issues with the bug template
