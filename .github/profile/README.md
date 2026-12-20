@@ -46,11 +46,6 @@ npx @smithery/cli install @csgaglobal/mcp-threat-intelligence --client claude
 | Plan | MCP Access | Price |
 |------|-----------|-------|
 | **Community** | 12 open-source MCPs | Free |
-| **Starter** | 24 MCPs | $79/mo |
-| **Professional** | 36 MCPs | $199/mo |
-| **Enterprise Sector** | All 70 MCPs | $499/mo |
-| **Enterprise Full** | All 67 + priority | $1,499/mo |
-| **Enterprise Custom** | Sovereign, air-gapped | $2,499+/mo |
 
 Individual MCP pricing: LVP $9/mo · MVP $29/mo · HVP $79/mo
 
